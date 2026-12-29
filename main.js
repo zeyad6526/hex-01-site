@@ -381,7 +381,7 @@ if (form && emailInput && feedback) {
         const res = await fetch(FORMSPREE_ENDPOINT, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ email, product: 'HEX-01-REV3', tier: 'early-bird-149' }),
+          body: JSON.stringify({ email, product: 'HEX-01-REV3.2', tier: 'early-bird-189' }),
         });
         if (!res.ok) throw new Error('Network error');
       } catch {
@@ -401,8 +401,13 @@ if (form && emailInput && feedback) {
 
     lastRegisteredEmail = email;
     emailInput.value = '';
-    feedback.textContent = `Confirmed — ${email} is reserved for the $149 Early-Bird waitlist.`;
-    feedback.style.color = '#10b981';
+    if (FORMSPREE_ENDPOINT) {
+      feedback.textContent = `Confirmed — ${email} is reserved for the $189 Early-Bird waitlist.`;
+      feedback.style.color = '#10b981';
+    } else {
+      feedback.textContent = `Demo preview only (local browser storage — live Formspree endpoint pending EVT launch): ${email}`;
+      feedback.style.color = '#f59e0b';
+    }
 
     if (votePanel) {
       votePanel.hidden = false;

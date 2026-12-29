@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io; object-src 'none'; base-uri 'self';" />
   <meta name="referrer" content="no-referrer" />
-  <meta name="description" content="HEX // 01 (REV 3.0 Pre-EVT Draft) — Open-source Dual-MCU pocket electronics, Voice AI &amp; IoT lab (ESP32-S3 + RP2350A) with 8x SN74AXC1T45, isolated 24V clamp rail, I2S Voice AI, 6-axis IMU, recessed SMA, and 6 magnetic modules including Thermal &amp; Macro Vision." />
-  <title>HEX // 01 — Open-Source Pocket Electronics, Voice AI &amp; IoT Lab (Pre-EVT Draft)</title>
+  <meta name="description" content="HEX // 01 (REV 3.2 Committee-Hardened Pre-EVT Draft) — Open-source Dual-MCU embedded protocol analyzer, Voice &amp; IoT lab (ESP32-S3-WROOM-1U + power-gated RP2350A, 2,400 mAh ~21-day carry, 8x SN74LVC1T45 1.65-5.5V, TCA9546A Qwiic, 4m Class 1 laser, RP-SMA &amp; Wave-1 CAN-FD / Power Profiler modules)." />
+  <title>HEX // 01 — Open-Source Embedded Protocol Analyzer &amp; IoT Lab (REV 3.2 Draft)</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -31,8 +31,8 @@
       </nav>
 
       <div class="nav-actions">
-        <a href="#instrument" class="nav-text-link">Web Workbench</a>
-        <a href="#reserve" class="pill-btn pill-light">Early-Bird — $149</a>
+        <a href="web-app/index.html" class="nav-text-link">Web Workbench</a>
+        <a href="#reserve" class="pill-btn pill-light">Early-Bird — $189</a>
         <button class="menu-btn" id="btn-menu" aria-label="Menu" aria-expanded="false">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" y1="8" x2="21" y2="8"/><line x1="3" y1="16" x2="21" y2="16"/></svg>
         </button>
@@ -43,29 +43,29 @@
   <!-- ==================== ACT I: PURE STUDIO DARKROOM HERO ==================== -->
   <section class="hero-cinema" id="top">
     <div class="wrap hero-head">
-      <p class="kicker reveal">OPEN-SOURCE HARDWARE · REV 3.0 PRE-EVT ENGINEERING DRAFT</p>
-      <h1 class="display-xl mask-reveal"><span>A full electronics &amp; AI lab.</span><br /><span class="d1">Machined for your pocket.</span></h1>
+      <p class="kicker reveal">OPEN-SOURCE HARDWARE · REV 3.2 COMMITTEE-HARDENED PRE-EVT DRAFT</p>
+      <h1 class="display-xl mask-reveal"><span>A full protocol &amp; IoT lab.</span><br /><span class="d1">Built honestly for your pocket.</span></h1>
       <p class="lead reveal d2">
-        Dual-MCU <strong>ESP32-S3 + RP2350A</strong>. 8-channel logic analyzer (1–75 MS/s zero-jitter PIO), 12-pin protected lab header (8× SN74AXC1T45 + isolated 24V clamp rail), 0–24V voltmeter/logger, Pocket J.A.R.V.I.S. full-duplex I2S Voice AI, 6-axis IMU, multi-radio RF with recessed SMA, and 6 snap-on modules — including Thermal &amp; Macro Vision.
+        Dual-MCU <strong>ESP32-S3-WROOM-1U + power-gated RP2350A</strong> with <strong>2,400 mAh</strong> (~21-day Deep-Sleep daily carry). <strong>2.8" capacitive glass touchscreen</strong>, side thumbwheel, burnt-orange Action button, <strong>4.0m Class 1 ToF laser</strong>, Taptic LRA, <strong>12-pin 1.65–5.5V protected header (8× SN74LVC1T45)</strong>, bottom <strong>USB-C OTG + TCA9546A Qwiic</strong>, FCC 15.203 <strong>RP-SMA</strong>, and focused Wave-1 magnetic modules.
       </p>
       <div class="hero-cta-row reveal d3">
-        <a href="#reserve" class="pill-btn pill-light pill-lg">Join Early-Bird Waitlist — $149</a>
-        <a href="#instrument" class="pill-btn pill-ghost pill-lg">Try Browser Workbench</a>
+        <a href="#reserve" class="pill-btn pill-light pill-lg">Join Early-Bird Waitlist — $189</a>
+        <a href="web-app/index.html" class="pill-btn pill-ghost pill-lg">Try Browser Workbench</a>
       </div>
-      <p class="hero-footnote reveal d3">Founders Early-Bird $149 · Campaign $169 · Retail MSRP $199 · Pre-EVT Design Stage (Zero Upfront Charge)</p>
+      <p class="hero-footnote reveal d3">Founders Early-Bird $189 · Campaign $199 · Retail MSRP $249 · Pre-EVT Stage (Zero Upfront Charge · MicroSD Not Included)</p>
     </div>
 
     <!-- Scroll-Driven Full-Bleed Cinema Hardware Stage -->
     <div class="cinema-stage-wrap" id="cinema-stage-wrap">
       <div class="cinema-frame" id="cinema-frame">
-        <img src="designs/hex01_rev25_monolith_hero.webp" alt="HEX // 01 Monolith REV 3.0 Extruded 6061 Aluminum Pocket Electronics & Voice AI Laboratory" />
+        <img src="designs/hex01_rev31_hero.webp" alt="HEX // 01 Monolith REV 3.2 Front and Rear Studio Concept Render" />
         <div class="cinema-vignette" aria-hidden="true"></div>
       </div>
       <div class="wrap cinema-meta">
-        <span>EXTRUDED 6061 + PC RF CAP (SMA)</span>
-        <span>104.0 × 66.0 × 18.5 MM</span>
-        <span>1,900 mAh UN38.3 · ~148G</span>
-        <span>2.8" IPS + I2S VOICE + IMU</span>
+        <span>PC+20%GF UNIBODY + C-ALU BUMPER</span>
+        <span>106.0 × 68.0 × 20.0 MM · ~177G</span>
+        <span>2,400 mAh (~21D EDC / ~110D SLEEP)</span>
+        <span>8× SN74LVC1T45 · QWIIC · 4M LASER</span>
       </div>
     </div>
   </section>
@@ -82,70 +82,43 @@
       </p>
       <div class="stat-row reveal d3">
         <div class="stat-col">
-          <span class="stat-val">1–75 MS/s</span>
-          <span class="stat-lbl">Zero-jitter integer PIO + 8 MB PSRAM</span>
+          <span class="stat-val">~21 Days</span>
+          <span class="stat-lbl">2,400 mAh + ~0.33 mA P14/P17 gated sleep</span>
         </div>
         <div class="stat-col">
-          <span class="stat-val">0.0 mA</span>
-          <span class="stat-lbl">MCU 3.3V back-feed via isolated VCLAMP_BUS</span>
+          <span class="stat-val">~177 g</span>
+          <span class="stat-lbl">PC+20%GF Unibody + C-Alu Bumper + Kickstand</span>
         </div>
         <div class="stat-col">
-          <span class="stat-val">I2S + IMU</span>
-          <span class="stat-lbl">INMP441 + MAX98357A Voice &amp; QMI8658</span>
+          <span class="stat-val">1.65–5.5V</span>
+          <span class="stat-lbl">8× SN74LVC1T45 + SMBJ5.0A + LM66100 VREF</span>
         </div>
         <div class="stat-col">
-          <span class="stat-val">6 Modules</span>
-          <span class="stat-lbl">LoRa · CAN-FD · Power · GPS · Thermal · Vision</span>
+          <span class="stat-val">4.0 m ToF</span>
+          <span class="stat-lbl">Class 1 Laser (FDA CDRH) + Taptic LRA + Touch</span>
         </div>
       </div>
 
-      <!-- Unabridged 4-Persona Capabilities Matrix (Zero Features Omitted) -->
+      <!-- Transparent Split: Guaranteed Day-1 Core (HEX OS v1.0) vs Post-Launch Community SDK (Hex Hub) -->
       <div class="spec-sheet reveal d3" style="margin-top:42px; text-align:left;">
         <div class="spec-col">
-          <p class="kicker dark">PRO LAB MODE (HEX OS v1.0 CORE)</p>
+          <p class="kicker dark">GUARANTEED DAY-1 CORE (HEX OS v1.0 — 6 DEMOABLE TOOLS)</p>
           <ul class="spec-ul">
-            <li><strong>8-Ch Logic + Auto-Sniff + Live Pinout HUD</strong> — 1–75 MS/s PIO, UART/I2C/SPI/1-Wire/PWM decode &amp; PulseView <code>.sr</code>/<code>.csv</code> export</li>
-            <li><strong>Auto-Pinout Detective</strong> — Hook up 8 wires randomly to detect GND, VCC, UART+Baud, I2C &amp; SPI automatically</li>
-            <li><strong>Standalone 1.8V–5V SWD Flasher &amp; CMSIS-DAP</strong> — Flash STM32/nRF52/RP2040 from MicroSD with zero laptop</li>
-            <li><strong>1.8V / 3.3V BIOS &amp; SPI/EEPROM Cloner</strong> — Dump &amp; restore laptop/router/ECU chips safely in the field</li>
-            <li><strong>AI → Standalone Pocket Apps</strong> — Describe any tool in English or Arabic to generate an offline MicroPython app icon</li>
+            <li><strong>8-Ch Logic Analyzer (1–75 MS/s Integer PIO)</strong> — UART/I2C/SPI/PWM decode + PulseView <code>.sr</code>/<code>.csv</code> export via 10 MHz SPI_MODE1</li>
+            <li><strong>Protected 0–24V Voltmeter, Continuity &amp; E-Fuse PSU</strong> — 500 kS/s slow waveform logger, 5ms Taptic beep, break-before-make 3.3V/5V (100/500 mA) &amp; PWM</li>
+            <li><strong>Auto-Pinout Detective + External I2C &amp; Qwiic</strong> — 8× 5V-safe SN74LVC1T45 shifters on CH0–CH7 + bottom Qwiic port isolated via TCA9546A (&lt;5µA, zero clashes)</li>
+            <li><strong>4.0m Class 1 Laser + 0.1° Level + White Torch</strong> — Built-in ST VL53L4CX rangefinder, QMI8658 IMU level, High-CRI white torch/SOS &amp; DRV2605L Taptic LRA</li>
+            <li><strong>Compliant Multi-Radio Lab</strong> — Wi-Fi/BLE scanner (ESP32-S3-WROOM-1U), ST25R3916B NFC R/W, side-view IR TX/RX &amp; CC1101 RP-SMA (RX + FCC 15.231 control)</li>
+            <li><strong>Browser Workbench &amp; Zero-Lock-In AI</strong> — WebUSB / HTTPS WebBLE, unlocked bootloader, Local Ollama ($0 offline) or HTTPS BYOK ($0)</li>
           </ul>
         </div>
         <div class="spec-col">
-          <p class="kicker dark">VOICE J.A.R.V.I.S. &amp; 6-AXIS IMU (QMI8658)</p>
+          <p class="kicker dark">POST-LAUNCH COMMUNITY &amp; OTA SDK (HEX HUB — EXPERIMENTAL)</p>
           <ul class="spec-ul">
-            <li><strong>Pocket J.A.R.V.I.S. Voice AI</strong> — Bilingual Arabic/English hands-free mic &amp; speaker (Ollama $0 · HTTPS BYOK $0 · Cloud Pro $4.99)</li>
-            <li><strong>Air Mouse &amp; Quick Gestures</strong> — Wave in mid-air to steer laptop/Smart TV cursor or shake to launch Radar/Voice</li>
-            <li><strong>Anti-Theft Motion Guard</strong> — Leave in bag or beside laptop; any movement triggers siren + phone alert</li>
-            <li><strong>0.1° Digital Precision Level</strong> — Instant spirit level for shelves, camera rigs &amp; wall mounts</li>
-            <li><strong>Living HEX CORE Companion</strong> — Real gravity fluid/orb physics on screen with haptics, XP &amp; Ice-Cyan LED sync</li>
-          </ul>
-        </div>
-        <div class="spec-col">
-          <p class="kicker dark">EVERYDAY, TRAVEL &amp; PRIVACY MODE</p>
-          <ul class="spec-ul">
-            <li><strong>Sixth Sense Visualizer</strong> — See invisible IR, Sub-GHz, Wi-Fi, BLE &amp; NFC signals around you live</li>
-            <li><strong>Privacy &amp; Travel Radar</strong> — Detect hidden AirTags/Tiles/SmartTags &amp; local Wi-Fi cameras with Geiger audio + Wi-Fi heatmap</li>
-            <li><strong>Smart Battery, Charger &amp; Cable Tester</strong> — Clear Good/Bad health verdict for home/car batteries &amp; USB gear</li>
-            <li><strong>Universal 1,000+ Offline IR Remote</strong> — Control ACs, TVs &amp; projectors + NFC tap business card &amp; Wi-Fi share</li>
-            <li><strong>Offline 2FA / TOTP Vault &amp; Security Key</strong> — USB-C / NFC authentication gated by physical D-Pad press</li>
-          </ul>
-        </div>
-        <div class="spec-col">
-          <p class="kicker dark">DESKTOP, GAMING, CREATORS &amp; CARS (HEX HUB)</p>
-          <ul class="spec-ul">
-            <li><strong>PC Telemetry HUD &amp; Stream Deck</strong> — Live CPU/GPU/Temp/FPS mini-monitor + programmable USB HID Macro Pad</li>
-            <li><strong>Creators &amp; Audio Toolkit</strong> — Haptic Presentation Clicker, IR/BLE Camera Timelapse Trigger, PC Fan PWM / RGB Tester &amp; Pocket MIDI / Metronome</li>
-            <li><strong>AI Car Mechanic (w/ MOD 02 CAN-FD)</strong> — Reads OBD-II PIDs &amp; explains Check Engine DTCs in plain Arabic/English</li>
-            <li><strong>Off-Grid &amp; Weather (w/ MOD 01 &amp; 04)</strong> — Off-grid LoRa Meshtastic chat + BME680 barometric storm alert</li>
-            <li><strong>Acoustic &amp; Vibration Stethoscope AI</strong> — Press against a car engine, AC compressor, washer, or motor; INMP441 + QMI8658 FFT spots failing bearings &amp; worn belts!</li>
-            <li><strong>Live 50+ Language Voice Interpreter</strong> — Hold button &amp; speak for instant two-way spoken travel translation (no $299 separate translator)</li>
-            <li><strong>Offline Field Brain (32 GB MicroSD)</strong> — Local zero-internet encyclopedia of 50,000 IC pinouts, OBD-II codes, appliance faults &amp; survival/first-aid guides</li>
-            <li><strong>Wi-Fi CSI Through-Wall Radar (ESP-IDF)</strong> — Detects room &amp; behind-door movement using existing Wi-Fi ripples — zero camera, $0 extra hardware</li>
-            <li><strong>AI Lecture &amp; Meeting Recorder (500h SD)</strong> — One-button INMP441 recording + bilingual Arabic/English AI summaries &amp; action items</li>
-            <li><strong>24-Bit Acoustic Studio &amp; USB Password Key</strong> — dB SPL meter, 32-band Music RTA, instrument tuner, coil-whine spotter, AES-256 USB Password Typer &amp; Flip-to-Focus IMU Pomodoro</li>
-            <li><strong>Multi-Protocol Macro &amp; HEX-TO-HEX</strong> — One shake/NFC tap triggers IR AC + Home Assistant + USB HID, or pair two HEX // 01 units for offline Sub-GHz chat &amp; HEX CORE XP!</li>
-            <li><strong>Thermal &amp; Vision Eyes (w/ MOD 05 &amp; 06)</strong> — Spot shorted caps, hidden hot cameras, HVAC leaks, read SMD chips, washer/AC fault codes &amp; translate foreign labels by voice!</li>
+            <li><strong>Voice AI &amp; Audio Tools (Power-Gated I2S on P17)</strong> — Experimental Pocket J.A.R.V.I.S. bilingual voice, meeting notes, live translation &amp; acoustic FFT/dB/tuner apps released via open-source OTA</li>
+            <li><strong>Field Programmer &amp; USB-C Host OTG Apps</strong> — Community MicroPython apps for SWD/SPI Flash utilities, USB-C Host serial consoles (FTDI/CH340), HID macro pads, PC Telemetry HUD &amp; Air Mouse</li>
+            <li><strong>Everyday Utility Apps</strong> — Offline 2FA/TOTP, anti-theft IMU motion alarm, Bluetooth tracker scanner &amp; interactive HEX CORE companion</li>
+            <li><strong>Honest Scope Discipline</strong> — We ship rock-solid Day-1 instrumentation first and publish open SDK templates so community apps grow without delaying Batch #1 hardware!</li>
           </ul>
         </div>
       </div>
@@ -157,25 +130,25 @@
     <div class="wrap">
       <div class="section-header-split reveal">
         <div>
-          <p class="kicker">REV 3.0 ARCHITECTURE DRAFT</p>
-          <h2 class="display-lg">Peel back the aluminum.</h2>
+          <p class="kicker">REV 3.2 COMMITTEE-HARDENED DRAFT</p>
+          <h2 class="display-lg">Peel back the monolith.</h2>
         </div>
         <p class="sub-copy">
-          Drag the studio divider left or right to inspect the 18.0 mm nominal stack-up (inside our 18.5 mm chassis) and 96×58 mm 4-layer ENIG PCB architecture.
+          Drag the divider to inspect the 55° kickstand studio concept, double-sided 96×58 mm 4-layer ENIG PCB (with 90° optical flex), and split-zone 106×68×20.0 mm stack-up.
         </p>
       </div>
 
       <div class="dissect-tabs reveal" id="dissect-tabs">
-        <button type="button" class="d-tab active" data-img="designs/hex01_rev25_exploded_view.webp" data-lbl="6-LAYER EXPLODED CONCEPT · REV 3.0">Exploded Concept</button>
-        <button type="button" class="d-tab" data-img="designs/hex01_rev25_engineering_blueprint.webp" data-lbl="REV 3.0 96×58MM PCB &amp; 18.5MM STACK-UP">4-Layer PCB Blueprint</button>
-        <button type="button" class="d-tab" data-img="designs/hex01_rev25_ports_and_modules_map.webp" data-lbl="12-PIN HEADER, SMA &amp; 6-MODULE MAP">Port &amp; 6-Module Map</button>
+        <button type="button" class="d-tab active" data-img="designs/hex01_rev31_desk_ports.webp" data-lbl="55° KICKSTAND &amp; PORTS STUDIO CONCEPT · REV 3.2">Desk Concept</button>
+        <button type="button" class="d-tab" data-img="designs/hex01_rev25_engineering_blueprint.webp" data-lbl="REV 3.2 DOUBLE-SIDED PCB &amp; 20.0MM STACK-UP">4-Layer PCB Blueprint</button>
+        <button type="button" class="d-tab" data-img="designs/hex01_rev25_ports_and_modules_map.webp" data-lbl="SPLIT TOP/BOTTOM PORTS &amp; WAVE-1/2 MODULES">Ports &amp; Module Map</button>
       </div>
 
       <!-- Physical Curtain Comparison Stage -->
       <div class="curtain-stage reveal" id="curtain-stage">
-        <img class="curtain-img" id="curtain-under" src="designs/hex01_rev25_exploded_view.webp" alt="HEX // 01 REV 3.0 Internal Engineering View" />
+        <img class="curtain-img" id="curtain-under" src="designs/hex01_rev31_desk_ports.webp" alt="HEX // 01 REV 3.2 55-Degree Kickstand Studio Render" />
         <div class="curtain-over-wrap" id="curtain-over-wrap">
-          <img class="curtain-img" src="designs/hex01_rev25_monolith_hero.webp" alt="HEX // 01 Monolith REV 3.0 Exterior" />
+          <img class="curtain-img" src="designs/hex01_rev31_hero.webp" alt="HEX // 01 Monolith REV 3.2 Front and Rear Studio Render" />
         </div>
 
         <div class="curtain-line" id="curtain-line" aria-hidden="true">
@@ -185,8 +158,8 @@
           </div>
         </div>
 
-        <span class="curtain-tag left">EXTERIOR · 104×66×18.5MM</span>
-        <span class="curtain-tag right" id="curtain-right-tag">6-LAYER EXPLODED CONCEPT · REV 3.0</span>
+        <span class="curtain-tag left">EXTERIOR · 106×68×20MM · ~177G</span>
+        <span class="curtain-tag right" id="curtain-right-tag">55° KICKSTAND &amp; PORTS STUDIO CONCEPT · REV 3.2</span>
         <input type="range" class="curtain-range" id="curtain-range" min="4" max="96" value="52" aria-label="Drag to compare exterior shell with internal architecture" />
       </div>
 
@@ -194,18 +167,18 @@
       <div class="arch-notes reveal">
         <div class="arch-note">
           <span class="mono-num">01</span>
-          <h3>10 MHz PL022-Safe Dual-MCU + Voice &amp; IMU</h3>
-          <p>ESP32-S3-N16R8 (with ~55 KB free internal SRAM headroom) handles Wi-Fi/BLE, 40 MHz IPS UI, full-duplex I2S Voice AI (INMP441 + MAX98357A), and QMI8658 6-axis IMU. Linked to RP2350A + 8 MB QSPI PSRAM at 10.0 MHz SPI_MODE1 (20% below RP2350 PL022's 12.5 MHz slave ceiling) with CRC-16 chunked transfers.</p>
+          <h3>10 MHz Mutex SPI + Zero-Leakage Sleep (~0.33 mA)</h3>
+          <p>ESP32-S3-WROOM-1U (U.FL + 2.4 GHz FPC antenna on top RF cap) talks to RP2350A over 10.0 MHz SPI_MODE1 through a 2ms-delayed SN74CB3Q3245PWR isolator (0.00 mA sleep). TCA9555 P17 gates WS2812B-V6 &amp; I2S audio, and TI TCA9546A (&lt;5µA) isolates Rear Pogo &amp; Bottom Qwiic with zero address collisions.</p>
         </div>
         <div class="arch-note">
           <span class="mono-num">02</span>
-          <h3>12-Pin Header + 8× SN74AXC1T45 + Isolated 24V Clamp</h3>
-          <p>Upgraded 12-pin (2×6) header adds VOUT, VREF (1.2V–5V), and 2× GND. Eight independent SN74AXC1T45 shifters + 2× 74HC595 enable real external I2C, full-duplex SPI, UART, and SWD flashing — while an isolated VCLAMP_BUS (SMBJ3.3A + TL431 shunt) sinks 8-ch +24V faults to GND with 0 mA injected into MCU 3.3V VDD.</p>
+          <h3>5V-Safe 8× SN74LVC1T45 + LM66100 VREF + Tracking 24V Guard</h3>
+          <p>Upgraded to 8× TI SN74LVC1T45DCKR (1.65V–5.5V, 6.5V Abs Max — completely safe on 5V Arduinos/ECUs!) with reverse-blocking LM66100 ideal-diode VREF (defaults OFF at boot) and tracking SMBJ5.0A VCLAMP_BUS sinking 8-ch +24V faults to GND with 0.0 mA back-feed into MCU 3.3V VDD.</p>
         </div>
         <div class="arch-note">
           <span class="mono-num">03</span>
-          <h3>Real RF Physics + Dedicated 5V Boost + Dead-Front Pogo</h3>
-          <p>Flush matte PC Top RF Cap adds a recessed gold SMA jack for a real 17.3 cm 433 MHz whip (VNA-validated in EVT). Dedicated TI TPS61023 supplies 5V out even while USB-C charges, SGM2553 switches 100/500 mA via TCA9555 P12, and rear 10-Pin Pogo stays 0V/Hi-Z in your pocket.</p>
+          <h3>PC+20%GF Unibody + C-Alu Bumper + FCC 15.203 RP-SMA</h3>
+          <p>One-piece RF-transparent PC+20%GF structural unibody + C-shaped CNC 6061-T6 aluminum bumper (zero NMT slits!) with graphite thermal sheet (&lt;43°C skin). Split-zone 2,400 mAh LiPo sits strictly in the upper 34mm zone — keeping the lower Pogo bay, N52 magnets, double-sided L4 &amp; kickstand 100% collision-free!</p>
         </div>
       </div>
     </div>
@@ -228,7 +201,7 @@
       <div class="bezel-chassis reveal">
         <div class="bezel-screen-well">
           <div class="ips-statusbar">
-            <span>HEX // 01 · REV 3.0</span>
+            <span>HEX // 01 · REV 3.2</span>
             <span id="ips-mode-title">LOGIC ANALYZER · 1–75 MS/s</span>
             <span>3.3V · 96%</span>
           </div>
@@ -261,7 +234,7 @@
             <strong>04 · 6 Snap Modules</strong>
             <span>Incl. Thermal &amp; Vision</span>
           </button>
-          <a href="#instrument" class="bezel-ext-link">Open Full 8-Ch Web App →</a>
+          <a href="web-app/index.html" class="bezel-ext-link">Open Full 8-Ch Web App →</a>
         </div>
       </div>
     </div>
@@ -273,10 +246,10 @@
       <div class="section-header-split reveal">
         <div>
           <p class="kicker">TACTILE CRAFTSMANSHIP &amp; EXPANSION</p>
-          <h2 class="display-lg">Built like a camera.<br />Grows into 6 labs.</h2>
+          <h2 class="display-lg">Built like a camera.<br />Focused Wave-1 expansion.</h2>
         </div>
         <p class="sub-copy">
-          Extruded 6061-T6 aluminum perimeter (8–12 min CNC finish), matte PC top RF cap with recessed SMA, RF-transparent rear NFC backplate, and 6 magnetic lower-half modules.
+          One-piece RF-transparent PC+20%GF structural unibody + C-shaped CNC 6061-T6 aluminum bumper (zero NMT slits), FCC 15.203 RP-SMA, graphite thermal spreading, and focused magnetic lab modules.
         </p>
       </div>
 
@@ -284,95 +257,79 @@
       <div class="swatch-grid reveal">
         <div class="swatch-card">
           <div class="swatch-sample sw-aluminum"></div>
-          <h3>6061-T6 Gunmetal</h3>
-          <p>Extruded 6061-T6 aluminum frame sized realistically at 104×66×18.5 mm to house a real 69.2×50×3.6 mm 2.8" IPS display and 1,900 mAh UN38.3 LiPo.</p>
+          <h3>PC+20%GF Unibody + C-Bumper</h3>
+          <p>Structural glass-filled PC unibody carries drop loads &amp; top RF transparency while a C-shaped CNC 6061-T6 aluminum bumper acts as a graphite-coupled heat sink (~177g honest mass).</p>
         </div>
         <div class="swatch-card">
           <div class="swatch-sample sw-smoked"></div>
-          <h3>PC RF Cap + Matte Back</h3>
-          <p>Matte glass-filled polycarbonate top RF window with recessed gold SMA for 433 MHz whip + matte glass/G10 rear backplate for upper NFC (VNA-tested in EVT).</p>
+          <h3>Smoked NFC Window + Lightguides</h3>
+          <p>Upper rear smoked window reveals the 46×20mm copper spiral NFC coil (over 0.35mm sintered ferrite), framed by side-injected acrylic HEX // GLYPH lightguides gated by P17.</p>
         </div>
         <div class="swatch-card">
           <div class="swatch-sample sw-gold"></div>
-          <h3>Hot-Plug 10-Pin Pogo + N/S Key</h3>
-          <p>Dead-front 10-pin Pogo (0V/Hi-Z idle, +0.3mm first-mate GND, DRV5032 Hall, TPS22918 1ms soft-start, PCA9517A + 74CB3Q isolators) with N/S magnets &amp; Ø2mm key pin.</p>
+          <h3>True 0V Dead-Front 10-Pin Pogo</h3>
+          <p>ALL 5 SPI/CS/IRQ lines isolated via SN74CB3Q3245 #2 (2ms RC inv OE#) + TCA9546A Ch0 I2C switch (&lt;5µA) + separate SGM2553 5V e-fuse + N/S magnets &amp; Ø2mm key pin.</p>
         </div>
         <div class="swatch-card">
           <div class="swatch-sample sw-silicone"></div>
-          <h3>12-Wire Lab Kit + SMA Whip</h3>
-          <p>Color-coded 12-wire silicone probe loom, Micro-Grabber clips, 0–24V probe, USB-C cable, and stubby 433 MHz SMA whip included in the box.</p>
+          <h3>12-Wire Lab Kit + RP-SMA Whip</h3>
+          <p>Color-coded 12-wire silicone probe loom, Micro-Grabber clips, 0–24V probe, USB-C cable, braided lanyard, and certified RP-SMA whip included (MicroSD not included).</p>
         </div>
       </div>
 
       <!-- Flush Magnetic Modules -->
       <div class="mod-divider reveal">
-        <p class="kicker">HEX-MOD SLAB · 88 × 30 × 9.5 MM · AT24C02 EEPROM (0x50–0x55) · 0% UPPER NFC OVERLAP</p>
-        <h3 class="display-md">Six engineered magnetic modules. Zero I2C conflicts.</h3>
+        <p class="kicker">HEX-MOD SLAB · 88 × 30 × 9.5 MM · 28.7 MM COMBINED · WAVE-1 FOCUSED NON-RF LAUNCH</p>
+        <h3 class="display-md">Two focused Wave-1 lab modules at launch. Wave-2 funded post-shipment.</h3>
       </div>
 
       <div class="mod-gallery reveal">
-        <figure class="mod-shot"><img src="designs/modules/01_hex01_rev25_mod_lora.webp" alt="MOD 01 HEX // LORA SX1262 + PCA9536" loading="lazy" /></figure>
-        <figure class="mod-shot"><img src="designs/modules/02_hex01_rev25_mod_can.webp" alt="MOD 02 HEX // CAN-FD MCP2518FD + B0505S-1WR3" loading="lazy" /></figure>
-        <figure class="mod-shot"><img src="designs/modules/03_hex01_rev25_mod_pwr.webp" alt="MOD 03 HEX // PWR INA228 @ 0x45" loading="lazy" /></figure>
-        <figure class="mod-shot"><img src="designs/modules/04_hex01_rev25_mod_gps.webp" alt="MOD 04 HEX // GPS + BME680" loading="lazy" /></figure>
+        <figure class="mod-shot"><img src="designs/modules/02_hex01_rev25_mod_can.webp" alt="MOD 02 HEX // CAN-FD MCP2518FD + B0505S-1WR3 (Wave 1)" loading="lazy" /></figure>
+        <figure class="mod-shot"><img src="designs/modules/03_hex01_rev25_mod_pwr.webp" alt="MOD 03 HEX // PWR INA228 @ 0x45 (Wave 1)" loading="lazy" /></figure>
+        <figure class="mod-shot"><img src="designs/modules/01_hex01_rev25_mod_lora.webp" alt="MOD 01 HEX // LORA SX1262 RP-SMA (Wave 2 Roadmap)" loading="lazy" /></figure>
+        <figure class="mod-shot"><img src="designs/modules/04_hex01_rev25_mod_gps.webp" alt="MOD 04 HEX // GPS 18x18 MAX-M10S + BME680 (Wave 2 Roadmap)" loading="lazy" /></figure>
       </div>
 
       <div class="mod-list reveal">
         <div class="mod-row">
-          <span class="mod-idx">01</span>
+          <span class="mod-idx">W1 · 02</span>
           <div class="mod-main">
-            <h4>Hex LoRa / Meshtastic <span class="tag-pill">Pre-Cert SX1262 + PCA9536</span></h4>
-            <p>Long-range Meshtastic &amp; off-grid chat module with dedicated PCA9536 I2C expander for SX1262 BUSY/RESET/DIO1 pins and gold SMA port.</p>
-          </div>
-          <span class="mod-cost">$39</span>
-        </div>
-        <div class="mod-row">
-          <span class="mod-idx">02</span>
-          <div class="mod-main">
-            <h4>Hex CAN-FD / OBD-II <span class="tag-pill">True Galvanic Isolation</span></h4>
+            <h4>Hex CAN-FD / OBD-II <span class="tag-pill">WAVE-1 LAUNCH · True Galvanic Isolation</span></h4>
             <p>Complete MCP2518FD SPI CAN-FD controller + ADuM1201 digital isolator + B0505S-1WR3 isolated 5V DC-DC + TJA1051 automotive transceiver.</p>
           </div>
-          <span class="mod-cost">$45</span>
+          <span class="mod-cost">$59</span>
         </div>
         <div class="mod-row">
-          <span class="mod-idx">03</span>
+          <span class="mod-idx">W1 · 03</span>
           <div class="mod-main">
-            <h4>Hex Power Profiler</h4>
-            <p>20-bit INA228 strapped to I2C 0x45 (zero collision with internal 0x40 INA219) + 0.1% 10 mΩ Kelvin shunt for µA IoT sleep profiling.</p>
+            <h4>Hex Power Profiler <span class="tag-pill">WAVE-1 LAUNCH · 20-Bit µA</span></h4>
+            <p>20-bit INA228 strapped to I2C 0x45 (isolated via TCA9546A Ch0) + 0.1% 10 mΩ Kelvin shunt for µA IoT sleep profiling.</p>
           </div>
-          <span class="mod-cost">$39</span>
+          <span class="mod-cost">$49</span>
         </div>
         <div class="mod-row">
-          <span class="mod-idx">04</span>
+          <span class="mod-idx">W2 · 01</span>
           <div class="mod-main">
-            <h4>Hex GPS + BME680</h4>
-            <p>25×25 mm ceramic GNSS patch antenna paired with BME680 temperature, humidity, pressure, and VOC field logging.</p>
+            <h4>Hex LoRa / Meshtastic <span class="tag-pill">WAVE-2 ROADMAP · SX1262 + RP-SMA</span></h4>
+            <p>Pre-certified SX1262 Meshtastic / off-grid text chat module (915 MHz FCC 15.247 / 868 MHz EN 300 220) + PCA9536 + FCC 15.203 RP-SMA — funded after Batch #1 ships.</p>
           </div>
-          <span class="mod-cost">$39</span>
+          <span class="mod-cost">$59</span>
         </div>
         <div class="mod-row">
-          <span class="mod-idx">05</span>
+          <span class="mod-idx">W2 · 04</span>
           <div class="mod-main">
-            <h4>Hex Thermal <span class="tag-pill">NEW · MLX90640</span></h4>
-            <p>Melexis MLX90640 32×24 Far-IR thermal camera (I2C 0x33) — spot shorted PCB capacitors &amp; hot MOSFETs, hidden warm hotel cameras, HVAC/water leaks behind walls, and overheated car brakes live on the 2.8" IPS screen.</p>
+            <h4>Hex GPS + BME680 <span class="tag-pill">WAVE-2 ROADMAP · 18×18 MAX-M10S</span></h4>
+            <p>Tuned 18×18×4mm ceramic GNSS patch (4.5mm ground-plane margin) + u-blox MAX-M10S LNA/SAW + BME680 environmental logging.</p>
           </div>
-          <span class="mod-cost">$69</span>
+          <span class="mod-cost">$49</span>
         </div>
         <div class="mod-row">
-          <span class="mod-idx">06</span>
+          <span class="mod-idx">W2 · 05</span>
           <div class="mod-main">
-            <h4>Hex Vision <span class="tag-pill">NEW · Macro SPI + Voice</span></h4>
-            <p>Digital SMD microscope &amp; everyday AI eye (Arducam Mega SPI + Ring LED) — ask J.A.R.V.I.S. to identify burned SMD chips &amp; replacements, or point at washer/AC fault codes, foreign medicine/product labels, or engine parts for instant voice translation &amp; explanation!</p>
+            <h4>Hex Thermal <span class="tag-pill">WAVE-2 ROADMAP · MLX90640</span></h4>
+            <p>Melexis MLX90640 32×24 Far-IR thermal camera (I2C 0x33) priced honestly for PCB hotspot, HVAC &amp; electrical panel diagnostics.</p>
           </div>
-          <span class="mod-cost">$35</span>
-        </div>
-        <div class="mod-row">
-          <span class="mod-idx">07+</span>
-          <div class="mod-main">
-            <h4>Wave-2 Modular Roadmap <span class="tag-pill">Same 10-Pin Pogo · Post-Launch</span></h4>
-            <p><strong>MOD 07 · Hex Laser Measure</strong> (VL53L4CD 4m laser tape) · <strong>MOD 08 · Hex RFID 125kHz + iButton Pro</strong> · <strong>MOD 09 · Hex Air &amp; Radiation</strong> (PM2.5/CO2/Geiger) · <strong>MOD 10 · Aviation &amp; Space SDR</strong> (ADS-B 1090 MHz aircraft radar &amp; NOAA weather) · <strong>MOD 11 · Bio-Pulse</strong> (MAX30102 HR/SpO2) — zero delay or cost added to Batch #1!</p>
-          </div>
-          <span class="mod-cost">Wave 2</span>
+          <span class="mod-cost">$119</span>
         </div>
       </div>
     </div>
@@ -387,7 +344,7 @@
           <h2 class="display-lg">Transparent specs, zero hype.</h2>
         </div>
         <p class="sub-copy">
-          Competitors below are shipping products today; HEX // 01 REV 3.0 is currently in Pre-EVT bench validation. Note that Flipper Zero includes 125 kHz RFID (we do not), and desktop tools like Analog Discovery 3 offer high-speed oscilloscopes (our 0–24V jack is a 500 kS/s voltmeter &amp; slow waveform logger).
+          Competitors below are shipping products today; HEX // 01 REV 3.2 is currently in Pre-EVT bench validation. Desktop tools like Analog Discovery 3 offer high-speed oscilloscopes (our 0–24V jack is a 500 kS/s voltmeter &amp; slow waveform logger), and dedicated RF toys include 125 kHz RFID (which we do not).
         </p>
       </div>
 
@@ -396,23 +353,21 @@
           <thead>
             <tr>
               <th>Specification</th>
-              <th class="col-hex">HEX // 01 (REV 3.0 Draft)</th>
-              <th>Flipper Zero</th>
-              <th>Flipper One (KS Nov '26)</th>
+              <th class="col-hex">HEX // 01 (REV 3.2 Draft)</th>
               <th>Bus Pirate 6</th>
+              <th>Glasgow Explorer</th>
               <th>Analog Discovery 3</th>
               <th>FNIRSI / DSLogic</th>
             </tr>
           </thead>
           <tbody>
-            <tr><td>Price (USD)</td><td class="col-hex strong">$149 EB / $169 / $199 MSRP</td><td>$169 (~$220 w/ Wi-Fi)</td><td>$399 Kickstarter</td><td>~$82.50</td><td>~$379</td><td>$45–$299</td></tr>
-            <tr><td>Standalone Display</td><td class="col-hex">2.8" IPS (69.2×50×3.6)</td><td>1.4" B&amp;W</td><td>Small B&amp;W</td><td>PC Tethered</td><td>PC Tethered</td><td>Scope or PC</td></tr>
-            <tr><td>Processors</td><td class="col-hex">ESP32-S3 + RP2350A</td><td>STM32 (64MHz)</td><td>RK3576 + RP2350</td><td>RP2350B</td><td>FPGA</td><td>MCU / FPGA</td></tr>
-            <tr><td>Logic &amp; Protocol Lab</td><td class="col-hex">1–75 MS/s + 8× 1T45 + SWD</td><td>No</td><td>No</td><td>PC / PulseView</td><td>125 MS/s Pro</td><td>DSLogic Pro</td></tr>
-            <tr><td>0–24V &amp; Protected PSU</td><td class="col-hex">Voltmeter/Logger + 3.3/5V</td><td>No</td><td>No</td><td>1–5V PSU Only</td><td>Pro Scope + PSU</td><td>FNIRSI Scope</td></tr>
-            <tr><td>RF Stack (Wi-Fi/Sub-GHz/NFC)</td><td class="col-hex">Wi-Fi/BLE/CC1101+SMA/NFC/IR</td><td>Sub-GHz/NFC/125kHz/IR</td><td>Wi-Fi 6E / M.2</td><td>No</td><td>No</td><td>No</td></tr>
-            <tr><td>Voice AI + 6-Axis IMU</td><td class="col-hex">I2S Mic/Spk + QMI8658</td><td>No</td><td>NPU Only</td><td>No</td><td>No</td><td>No</td></tr>
-            <tr><td>Snap-On Thermal / CAN-FD</td><td class="col-hex">6 Magnetic Modules</td><td>GPIO Boards</td><td>Internal M.2</td><td>No</td><td>Adapters</td><td>No</td></tr>
+            <tr><td>Price (USD)</td><td class="col-hex strong">$189 EB / $199 / $249 MSRP</td><td>~$82.50</td><td>$150–$200+</td><td>~$379</td><td>$45–$299</td></tr>
+            <tr><td>Standalone Display &amp; Carry</td><td class="col-hex">2.8" Touch IPS · ~21d · ~177g</td><td>PC Tethered</td><td>PC Tethered</td><td>PC Tethered</td><td>Scope or PC</td></tr>
+            <tr><td>Processors</td><td class="col-hex">ESP32-S3-1U + RP2350A</td><td>RP2350B</td><td>iCE40HX8K FPGA</td><td>FPGA</td><td>MCU / FPGA</td></tr>
+            <tr><td>Logic &amp; Protocol Lab</td><td class="col-hex">1–75 MS/s + 8× LVC1T45 (5V)</td><td>PC / PulseView</td><td>Pro FPGA</td><td>125 MS/s Pro</td><td>DSLogic Pro</td></tr>
+            <tr><td>0–24V &amp; Protected PSU</td><td class="col-hex">500kS/s Logger + 3.3/5V E-Fuse</td><td>1–5V PSU Only</td><td>Programmable I/O</td><td>Pro Scope + PSU</td><td>FNIRSI Scope</td></tr>
+            <tr><td>RF + Optical Sensors</td><td class="col-hex">Wi-Fi/BLE/CC1101 RP-SMA/NFC/4m ToF</td><td>No</td><td>No</td><td>No</td><td>No</td></tr>
+            <tr><td>Wave-1 Magnetic Expansion</td><td class="col-hex">Isolated CAN-FD + 20-Bit Power</td><td>No</td><td>No</td><td>Adapters</td><td>No</td></tr>
           </tbody>
         </table>
       </div>
@@ -422,19 +377,19 @@
         <div class="spec-col">
           <p class="kicker dark">IN THE BOX (TARGET PRODUCTION KIT)</p>
           <ul class="spec-ul">
-            <li><strong>HEX // 01 Unit</strong> — 104×66×18.5 mm Extruded 6061 Aluminum, 2.8" IPS, 1,900 mAh UN38.3 LiPo (~148 g)</li>
-            <li><strong>12-Wire Silicone Harness</strong> — Color-coded CH0–CH7, VOUT, VREF, 2× GND + Micro-Grabber clips</li>
-            <li><strong>0–24V Probe + 433 MHz SMA Whip + USB-C</strong> — Braided data/charge cable included</li>
-            <li><strong>3-Tier Zero-Lock-In AI</strong> — Local Ollama ($0 offline), HTTPS BYOK ($0), or optional $4.99/mo Hex Cloud Pro</li>
+            <li><strong>HEX // 01 Unit</strong> — 106×68×20.0 mm PC+20%GF Unibody + C-Alu Bumper (~177g), 2.8" Touch IPS, 2,400 mAh UN38.3 LiPo (~21d EDC), 55° Kickstand &amp; 4.0m Class 1 Laser</li>
+            <li><strong>12-Wire Silicone Harness + Braided Lanyard</strong> — Color-coded CH0–CH7, VOUT, VREF, 2× GND + Micro-Grabber clips (MicroSD card not included)</li>
+            <li><strong>0–24V Probe + Certified RP-SMA Whip + USB-C</strong> — Braided data/charge cable included</li>
+            <li><strong>Zero-Lock-In AI</strong> — Local Ollama ($0 offline), HTTPS BYOK ($0), or optional Hex Cloud Pro</li>
           </ul>
         </div>
         <div class="spec-col">
-          <p class="kicker dark">HONEST 10–14 MONTH DEVELOPMENT ROADMAP</p>
+          <p class="kicker dark">HONEST 12–16 MONTH DEVELOPMENT ROADMAP</p>
           <ul class="spec-ul">
-            <li><strong>Gate 0 · Done</strong> — REV 3.0 Dual-MCU architecture, CI-compiled ESP32-S3/RP2350 firmware &amp; analytical SPICE model</li>
-            <li><strong>Gate 1 · Active Now</strong> — Physical breadboard bench proof (10 MHz SPI, isolated 24V board, I2S Voice, IMU) + 20–30 user interviews</li>
-            <li><strong>Gate 2 · Months 3–5</strong> — Custom 4-layer ENIG EVT PCB, VNA RF/NFC tuning &amp; Shenzhen Pre-Compliance EMC</li>
-            <li><strong>Gate 3 · Months 6–14</strong> — Crowd Supply campaign (550-unit goal), FCC/CE RED + mandatory EU EN 18031 certs &amp; Batch #1 fulfillment</li>
+            <li><strong>Gate 0 · Done</strong> — REV 3.2 Committee-Hardened architecture, CI-compiled ESP32-S3/RP2350 firmware &amp; SPICE model</li>
+            <li><strong>Gate 1 · Active Now</strong> — Physical breadboard bench proof (10 MHz SPI, isolated 24V board, ToF, IMU) + 1:1 3D STEP clash check + 20–30 user interviews</li>
+            <li><strong>Gate 2 · Months 4–7</strong> — Double-sided 4-layer ENIG EVT PCB + 90° optical flex, VNA RF/NFC tuning &amp; Pre-Compliance EMC</li>
+            <li><strong>Gate 3 · Months 8–16</strong> — Crowd Supply campaign, FCC/CE RED + EN 18031 Notified Body + US FDA CDRH Class 1 Laser filing &amp; Batch #1 shipment</li>
           </ul>
         </div>
       </div>
@@ -467,7 +422,7 @@
               <span class="faq-plus">+</span>
             </button>
             <div class="faq-a"><div class="faq-a-in">
-              <p>Yes — our $42,000 NRE budget explicitly allocates $24k–$34k for 4-radio FCC Part 15B/15C + EU CE RED + mandatory <strong>EN 18031</strong> cybersecurity compliance (effective Aug 1, 2025), plus physical D-Pad Center consent on PSU/PWM/Pull-up/Sub-GHz TX and HTTPS-only WebBLE/BYOK.</p>
+              <p>Yes — our realistic $72,000 Fixed NRE budget allocates $38k–$44k for 4-radio FCC Part 15B/15C (with FCC 15.203 RP-SMA), EU CE RED + mandatory <strong>EN 18031</strong> cybersecurity (including EU Notified Body contingency and mandatory unique pairing PIN), and US <strong>FDA CDRH Class 1 Laser</strong> registration for the VL53L4CX.</p>
             </div></div>
           </div>
           <div class="faq-item">
@@ -488,26 +443,26 @@
   <section class="chapter-dark reserve-sec" id="reserve">
     <div class="wrap narrow center-txt">
       <p class="kicker reveal">BATCH #1 · PRE-LAUNCH WAITLIST</p>
-      <h2 class="display-lg reveal d1">Reserve HEX // 01 at $149.</h2>
+      <h2 class="display-lg reveal d1">Reserve HEX // 01 at $189.</h2>
       <p class="lead reveal d2">
-        Waitlist members get early access to our working EVT bench demos, user interviews, and a 48-hour Founders Early-Bird head start ($149 vs $199 MSRP — $20 less than Flipper Zero!). Zero spam, zero upfront charge.
+        Waitlist members get early access to our working EVT bench demos, user interviews, and a 48-hour Founders Early-Bird head start ($189 vs $249 MSRP). Zero spam, zero upfront charge.
       </p>
 
       <div class="pricing-strip reveal d2">
         <div class="p-mini">
           <span class="p-tag">EARLY-BIRD · 48H</span>
-          <strong>$149</strong>
-          <small>MSRP $199 · 12-Wire Probes + SMA</small>
+          <strong>$189</strong>
+          <small>MSRP $249 · 12-Wire Probes + RP-SMA</small>
         </div>
         <div class="p-mini">
-          <span class="p-tag">THERMAL / PRO BUNDLES</span>
-          <strong>$229–$239</strong>
-          <small>With MLX90640 or LoRa + CAN-FD</small>
+          <span class="p-tag">CAMPAIGN CORE</span>
+          <strong>$199</strong>
+          <small>Full Protocol, Voice &amp; IoT Lab</small>
         </div>
         <div class="p-mini">
-          <span class="p-tag">MASTER LAB · ALL-IN</span>
-          <strong>$349</strong>
-          <small>All 6 Modules + Case + 1yr Cloud</small>
+          <span class="p-tag">PRO LAB BUNDLE</span>
+          <strong>$279</strong>
+          <small>Base + Wave-1 CAN-FD &amp; Power Profiler</small>
         </div>
       </div>
 
@@ -540,16 +495,16 @@
       <div class="footer-top">
         <span class="wordmark"><span class="leica-dot"></span><span>HEX // 01</span></span>
         <div class="footer-links">
-          <a href="#instrument">Browser Workbench</a>
+          <a href="web-app/index.html">Browser Workbench</a>
           <a href="#dissect">Engineering</a>
           <a href="#instrument">Live Display</a>
           <a href="#bench">Comparison</a>
           <a href="#specs">Roadmap</a>
         </div>
-        <span class="footer-copy">© 2026 HEX Instruments · REV 3.0 Pre-EVT Draft</span>
+        <span class="footer-copy">© 2026 HEX Instruments · REV 3.2 Committee-Hardened Pre-EVT Draft</span>
       </div>
       <p class="footer-legal">
-        All third-party trademarks (Flipper Zero, Flipper One, Saleae, Bus Pirate, Digilent Analog Discovery, DSLogic, FNIRSI, and Sigrok/PulseView) belong to their respective owners. HEX // 01 REV 3.0 specifications are preliminary Pre-EVT engineering targets subject to physical bench, VNA, and EMC verification.
+        All third-party trademarks (Saleae, Bus Pirate, Glasgow, Digilent Analog Discovery, DSLogic, FNIRSI, and Sigrok/PulseView) belong to their respective owners. HEX // 01 REV 3.2 specifications are preliminary Pre-EVT engineering targets subject to physical bench, 3D STEP, VNA, and EMC verification. All connectivity features are designed strictly for authorized owner diagnostics and open-source hardware education.
       </p>
     </div>
   </footer>
