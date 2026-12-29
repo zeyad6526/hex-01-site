@@ -381,7 +381,7 @@ if (form && emailInput && feedback) {
         const res = await fetch(FORMSPREE_ENDPOINT, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ email, product: 'HEX-01-REV3', tier: 'early-bird-159' }),
+          body: JSON.stringify({ email, product: 'HEX-01-REV3', tier: 'early-bird-149' }),
         });
         if (!res.ok) throw new Error('Network error');
       } catch {
@@ -401,7 +401,7 @@ if (form && emailInput && feedback) {
 
     lastRegisteredEmail = email;
     emailInput.value = '';
-    feedback.textContent = `Confirmed — ${email} is reserved for the $159 Early-Bird waitlist.`;
+    feedback.textContent = `Confirmed — ${email} is reserved for the $149 Early-Bird waitlist.`;
     feedback.style.color = '#10b981';
 
     if (votePanel) {
