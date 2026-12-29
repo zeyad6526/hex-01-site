@@ -1,0 +1,496 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io; object-src 'none'; base-uri 'self';" />
+  <meta name="referrer" content="no-referrer" />
+  <meta name="description" content="HEX // 01 — An open-source pocket electronics laboratory built from extruded 6061-T6 aluminum. Dual-MCU ESP32-S3 + RP2350, up to 100 MS/s logic analyzer, 0-24V scope, protected PSU, wireless stack, and AI Hardware Copilot." />
+  <title>HEX // 01 — Precision Pocket Electronics Lab</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ultra-Minimal Apple/Leica Adaptive Glass Header -->
+  <header class="nav" id="main-nav">
+    <div class="nav-progress" id="nav-progress" aria-hidden="true"></div>
+    <div class="wrap nav-inner">
+      <a href="#top" class="wordmark">
+        <span class="leica-dot" aria-hidden="true"></span>
+        <span>HEX // 01</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#dissect">Engineering</a>
+        <a href="#instrument">Live Display</a>
+        <a href="#materials">Materials</a>
+        <a href="#bench">Comparison</a>
+        <a href="#specs">Tech Specs</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="../web-app/index.html" class="nav-text-link">Web Workbench</a>
+        <a href="#reserve" class="pill-btn pill-light">Reserve — $129</a>
+        <button class="menu-btn" id="btn-menu" aria-label="Menu" aria-expanded="false">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="3" y1="8" x2="21" y2="8"/><line x1="3" y1="16" x2="21" y2="16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== ACT I: PURE STUDIO DARKROOM HERO ==================== -->
+  <section class="hero-cinema" id="top">
+    <div class="wrap hero-head">
+      <p class="kicker reveal">OPEN-SOURCE HARDWARE · EDITION 01</p>
+      <h1 class="display-xl mask-reveal"><span>A full electronics lab.</span><br /><span class="d1">Machined for your pocket.</span></h1>
+      <p class="lead reveal d2">
+        Dual-MCU <strong>ESP32-S3 + RP2350</strong>. 100 MS/s logic analyzer, 0–24V scope, short-circuit protected PSU, five built-in radios, flush magnetic slab modules, and an AI Hardware Copilot — in a 16.5mm gunmetal aluminum monolith.
+      </p>
+      <div class="hero-cta-row reveal d3">
+        <a href="#reserve" class="pill-btn pill-light pill-lg">Reserve Early-Bird — $129</a>
+        <a href="../web-app/index.html" class="pill-btn pill-ghost pill-lg">Try Browser Workbench</a>
+      </div>
+      <p class="hero-footnote reveal d3">Save $40 off $169 MSRP · 100% Legal Test &amp; Measurement · Global fulfillment via Crowd Supply</p>
+    </div>
+
+    <!-- Scroll-Driven Full-Bleed Cinema Hardware Stage -->
+    <div class="cinema-stage-wrap" id="cinema-stage-wrap">
+      <div class="cinema-frame" id="cinema-frame">
+        <img src="designs/hex01_rev25_monolith_hero.webp" alt="HEX // 01 Monolith REV 2.5 Extruded 6061 Gunmetal Aluminum Pocket Electronics Laboratory" />
+        <div class="cinema-vignette" aria-hidden="true"></div>
+      </div>
+      <div class="wrap cinema-meta">
+        <span>EXTRUDED 6061 + RF MATTE BACK</span>
+        <span>98.0 × 64.0 × 16.5 MM</span>
+        <span>~2,312 mAh · ~130G</span>
+        <span>2.8" 60FPS IPS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ACT II: EDITORIAL STATEMENT (GALLERY WHITE) ==================== -->
+  <section class="chapter-light statement-sec">
+    <div class="wrap narrow">
+      <p class="kicker dark reveal">WHY WE BUILT THIS</p>
+      <h2 class="editorial-quote reveal d1">
+        Engineers shouldn't carry a $220 wireless gadget, a $499 desk-bound logic analyzer, and an unprotected devboard just to debug one sensor.
+      </h2>
+      <p class="editorial-body reveal d2">
+        We respect Flipper Zero, Saleae, and Bus Pirate. Each solved one piece of the puzzle. HEX // 01 brings the daily 80% of all three into a single, legal, expense-report-ready instrument — with built-in Wi-Fi, real input protection, and zero dangling boards.
+      </p>
+      <div class="stat-row reveal d3">
+        <div class="stat-col">
+          <span class="stat-val">$801 → $129</span>
+          <span class="stat-lbl">Replaces 3 separate bench tools</span>
+        </div>
+        <div class="stat-col">
+          <span class="stat-val">100 MS/s</span>
+          <span class="stat-lbl">RP2350 PIO (RLE) + 8 MB PSRAM</span>
+        </div>
+        <div class="stat-col">
+          <span class="stat-val">&lt;1 ms</span>
+          <span class="stat-lbl">SGM2553 electronic short-circuit fuse</span>
+        </div>
+        <div class="stat-col">
+          <span class="stat-val">0 Wires</span>
+          <span class="stat-lbl">Hot-plug 10-pin magnetic Pogo modules</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ACT III: REALISTIC PHYSICAL DISSECTION CURTAIN ==================== -->
+  <section class="chapter-dark dissect-sec" id="dissect">
+    <div class="wrap">
+      <div class="section-header-split reveal">
+        <div>
+          <p class="kicker">PRECISION ARCHITECTURE</p>
+          <h2 class="display-lg">Peel back the aluminum.</h2>
+        </div>
+        <p class="sub-copy">
+          Drag the studio divider left or right to inspect the 6-layer mechanical stack-up and 4-layer ENIG PCB inside the 16.5mm Monolith chassis.
+        </p>
+      </div>
+
+      <div class="dissect-tabs reveal" id="dissect-tabs">
+        <button type="button" class="d-tab active" data-img="designs/hex01_rev25_exploded_view.webp" data-lbl="6-LAYER EXPLODED ASSEMBLY · REV 2.5">Exploded Internals</button>
+        <button type="button" class="d-tab" data-img="designs/hex01_rev25_engineering_blueprint.webp" data-lbl="4-LAYER ENIG PCB &amp; 16.5MM STACK-UP">4-Layer PCB Blueprint</button>
+        <button type="button" class="d-tab" data-img="designs/hex01_rev25_ports_and_modules_map.webp" data-lbl="EXTERNAL PORTS &amp; HEX-MOD SLAB MAP">Port &amp; Interface Map</button>
+      </div>
+
+      <!-- Physical Curtain Comparison Stage -->
+      <div class="curtain-stage reveal" id="curtain-stage">
+        <!-- Underneath: Interior Blueprint / Exploded -->
+        <img class="curtain-img" id="curtain-under" src="designs/hex01_rev25_exploded_view.webp" alt="HEX // 01 REV 2.5 Internal Engineering View" />
+        <!-- On top: Exterior CNC Photo (clipped dynamically by slider %) -->
+        <div class="curtain-over-wrap" id="curtain-over-wrap">
+          <img class="curtain-img" src="designs/hex01_rev25_monolith_hero.webp" alt="HEX // 01 Monolith REV 2.5 Exterior" />
+        </div>
+
+        <!-- Physical Studio Handle -->
+        <div class="curtain-line" id="curtain-line" aria-hidden="true">
+          <div class="curtain-knob">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+          </div>
+        </div>
+
+        <span class="curtain-tag left">EXTERIOR · EXTRUDED 6061</span>
+        <span class="curtain-tag right" id="curtain-right-tag">6-LAYER EXPLODED ASSEMBLY</span>
+        <input type="range" class="curtain-range" id="curtain-range" min="4" max="96" value="52" aria-label="Drag to compare exterior shell with internal architecture" />
+      </div>
+
+      <!-- 3 Clean Architectural Callouts -->
+      <div class="arch-notes reveal">
+        <div class="arch-note">
+          <span class="mono-num">01</span>
+          <h3>Dual-MCU + 16MB Total PSRAM</h3>
+          <p>ESP32-S3 (8MB Octal PSRAM) drives the 60fps LVGL display, TinyUSB composite desktop link, and Wi-Fi/BLE. RP2350 + 8MB QSPI PSRAM runs up to 100 MS/s (RLE) PIO capture over 32MHz SPI DMA.</p>
+        </div>
+        <div class="arch-note">
+          <span class="mono-num">02</span>
+          <h3>RF-Engineered Enclosure</h3>
+          <p>Extruded 6061-T6 aluminum frame with light CNC finish, flush matte polycarbonate Top RF Cap, RF-transparent matte backplate (0% upper NFC block), and RF-shielded TI CC1101 Sub-GHz (TX+RX).</p>
+        </div>
+        <div class="arch-note">
+          <span class="mono-num">03</span>
+          <h3>24V Continuous + Pocket-Proof Pogo</h3>
+          <p>Littelfuse 0805L002YR (20mA/60mA/63V) + 180Ω (0.75W) + BAT54S + 47Ω Stage-2 + 0.5pF ESD on all 8 channels (SPICE-verified 58.3MHz BW), SGM2553 2µs clamp, plus dead-front hot-plug Pogo isolation (TPS22918, PCA9517A, DRV5032 Hall) with N/S magnets &amp; Ø2mm key pin.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ACT IV: REALISTIC MACRO INSTRUMENT DISPLAY ==================== -->
+  <section class="chapter-light instrument-sec" id="instrument">
+    <div class="wrap">
+      <div class="section-header-split reveal">
+        <div>
+          <p class="kicker dark">LIVE ON-DEVICE INTERFACE</p>
+          <h2 class="display-lg">Touch the instrument.<br />See how it works.</h2>
+        </div>
+        <p class="sub-copy">
+          Switch modes on the machined aluminum bezel below to test the real-time 100 MS/s I2C AI Auto-Fix, the sub-millisecond short-circuit fuse, and flush magnetic module auto-detection.
+        </p>
+      </div>
+
+      <!-- Photorealistic Machined Aluminum Hardware Bezel -->
+      <div class="bezel-chassis reveal">
+        <div class="bezel-screen-well">
+          <div class="ips-statusbar">
+            <span>HEX // 01</span>
+            <span id="ips-mode-title">LOGIC ANALYZER · 100 MS/s</span>
+            <span>3.3V · 96%</span>
+          </div>
+
+          <canvas id="ips-canvas" width="760" height="300"></canvas>
+
+          <div class="ips-footer-bar">
+            <span class="ips-status-led" id="ips-led"></span>
+            <span id="ips-readout">CH0/CH1 I2C · ADDR 0x48 [NACK] · MISSING PULL-UPS DETECTED</span>
+            <button type="button" class="ips-action-btn" id="ips-action-btn">Apply AI Fix (10kΩ Pull-ups)</button>
+          </div>
+        </div>
+
+        <!-- Physical Tactile Side Control Strip -->
+        <div class="bezel-controls">
+          <div class="bezel-label">MODE SELECT</div>
+          <button type="button" class="hw-key active" data-mode="logic">
+            <strong>01 · Logic &amp; AI</strong>
+            <span>I2C NACK → 1-Click Fix</span>
+          </button>
+          <button type="button" class="hw-key" data-mode="power">
+            <strong>02 · Protected PSU</strong>
+            <span>Test &lt;1ms Short Trip</span>
+          </button>
+          <button type="button" class="hw-key" data-mode="rf">
+            <strong>03 · RF Spectrum</strong>
+            <span>433.92 MHz Sub-GHz</span>
+          </button>
+          <button type="button" class="hw-key" data-mode="module">
+            <strong>04 · Snap Module</strong>
+            <span>EEPROM Auto-Launch</span>
+          </button>
+          <a href="../web-app/index.html" class="bezel-ext-link">Open Full 8-Ch Web App →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ACT V: REAL MATERIALS & MAGNETIC MODULES (DARK STUDIO) ==================== -->
+  <section class="chapter-dark materials-sec" id="materials">
+    <div class="wrap">
+      <div class="section-header-split reveal">
+        <div>
+          <p class="kicker">TACTILE CRAFTSMANSHIP</p>
+          <h2 class="display-lg">Built like a camera.<br />Not a devboard.</h2>
+        </div>
+        <p class="sub-copy">
+          Every surface you touch is chosen for thermal stability, RF transparency, and years of daily pocket carry.
+        </p>
+      </div>
+
+      <!-- Tactile Material Swatches -->
+      <div class="swatch-grid reveal">
+        <div class="swatch-card">
+          <div class="swatch-sample sw-aluminum"></div>
+          <h3>6061-T6 Gunmetal</h3>
+          <p>Extruded 6061-T6 aluminum exoskeleton with light CNC finishing, bead-blasted and hard-anodized for a matte, fingerprint-resistant finish.</p>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-sample sw-smoked"></div>
+          <h3>RF-Transparent Matte Back</h3>
+          <p>Bead-blasted matte-black glass/G10 backplate matching the CNC aluminum frame while passing 100% of NFC, Wi-Fi, BLE, and Sub-GHz range.</p>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-sample sw-gold"></div>
+          <h3>Hot-Plug 10-Pin Pogo + N/S Key</h3>
+          <p>Dead-front pocket-proof 10-pin gold Pogo bus (0V &amp; Hi-Z isolated when idle, +0.3mm first-mate GND, DRV5032 Hall, TPS22918 soft-start) with polarized N/S magnets and Ø2mm keying pin.</p>
+        </div>
+        <div class="swatch-card">
+          <div class="swatch-sample sw-silicone"></div>
+          <h3>High-Flex Silicone</h3>
+          <p>Color-coded 8-channel silicone probe loom and micro-grabber clips included in the box — zero stiff PVC wires.</p>
+        </div>
+      </div>
+
+      <!-- Flush Magnetic Modules -->
+      <div class="mod-divider reveal">
+        <p class="kicker">MODULAR EXPANSION · AT24C02 EEPROM PLUG &amp; PLAY · UPPER NFC 0% BLOCKED</p>
+        <h3 class="display-md">Four flush 86×30×9.5mm slab modules. Zero dangling boards.</h3>
+      </div>
+
+      <div class="mod-gallery reveal">
+        <figure class="mod-shot"><img src="designs/modules/01_hex01_rev25_mod_lora.webp" alt="MOD 01 HEX // LORA SX1262 snapped onto lower half of HEX // 01 Monolith" loading="lazy" /></figure>
+        <figure class="mod-shot"><img src="designs/modules/02_hex01_rev25_mod_can.webp" alt="MOD 02 HEX // CAN OBD-II snapped onto lower half of HEX // 01 Monolith" loading="lazy" /></figure>
+        <figure class="mod-shot"><img src="designs/modules/03_hex01_rev25_mod_pwr.webp" alt="MOD 03 HEX // PWR INA228 snapped onto lower half of HEX // 01 Monolith" loading="lazy" /></figure>
+        <figure class="mod-shot"><img src="designs/modules/04_hex01_rev25_mod_gps.webp" alt="MOD 04 HEX // GPS + BME680 snapped onto lower half of HEX // 01 Monolith" loading="lazy" /></figure>
+      </div>
+
+      <div class="mod-list reveal">
+        <div class="mod-row">
+          <span class="mod-idx">01</span>
+          <div class="mod-main">
+            <h4>Hex LoRa / Meshtastic <span class="tag-pill">Launch Priority</span></h4>
+            <p>Pre-certified SX1262 sub-GHz long-range transceiver inside an 86×30×9.5mm CNC slab with gold SMA port for off-grid Meshtastic telemetry and 10+ km range testing.</p>
+          </div>
+          <span class="mod-cost">$39</span>
+        </div>
+        <div class="mod-row">
+          <span class="mod-idx">02</span>
+          <div class="mod-main">
+            <h4>Hex CAN / OBD-II</h4>
+            <p>Isolated automotive CAN bus transceiver to decode live vehicle frames, RPM, and AI-explained DTC fault codes.</p>
+          </div>
+          <span class="mod-cost">$39</span>
+        </div>
+        <div class="mod-row">
+          <span class="mod-idx">03</span>
+          <div class="mod-main">
+            <h4>Hex Power Profiler</h4>
+            <p>20-bit INA228 microamp profiler for measuring deep-sleep IoT battery life down to µA precision.</p>
+          </div>
+          <span class="mod-cost">$35</span>
+        </div>
+        <div class="mod-row">
+          <span class="mod-idx">04</span>
+          <div class="mod-main">
+            <h4>Hex GPS + BME680</h4>
+            <p>Multi-constellation GPS receiver paired with temperature, humidity, pressure, and air-quality field logging.</p>
+          </div>
+          <span class="mod-cost">$35</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ACT VI: HONEST BENCHMARK & SPECS (GALLERY WHITE) ==================== -->
+  <section class="chapter-light compare-sec" id="bench">
+    <div class="wrap">
+      <div class="section-header-split reveal">
+        <div>
+          <p class="kicker dark">HONEST BENCHMARK</p>
+          <h2 class="display-lg">Numbers, not hype.</h2>
+        </div>
+        <p class="sub-copy">
+          If you need 500 MS/s desktop FPGA streaming, buy a Saleae Pro. If you want one pocket instrument that covers 80% of your daily bench work for $129, compare the specs below.
+        </p>
+      </div>
+
+      <div class="table-card reveal">
+        <table class="clean-table">
+          <thead>
+            <tr>
+              <th>Specification</th>
+              <th class="col-hex">HEX // 01</th>
+              <th>Flipper Zero</th>
+              <th>Flipper One</th>
+              <th>Bus Pirate 6</th>
+              <th>LilyGO T-Embed</th>
+              <th>Saleae Logic 8</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>Price (USD)</td><td class="col-hex strong">$129 EB / $169</td><td>$169 ($220+ w/ Wi-Fi)</td><td>$399–$550</td><td>~$82.50</td><td>$55–$95</td><td>$499+</td></tr>
+            <tr><td>Standalone Display</td><td class="col-hex">2.8" IPS 60fps</td><td>1.4" B&amp;W</td><td>Small B&amp;W</td><td>None (PC only)</td><td>1.9" IPS</td><td>None (PC only)</td></tr>
+            <tr><td>Processors</td><td class="col-hex">ESP32-S3 + RP2350</td><td>STM32 (64MHz)</td><td>RK3576 + RP2350</td><td>RP2350B</td><td>ESP32-S3</td><td>FPGA</td></tr>
+            <tr><td>Built-in Wi-Fi + BLE</td><td class="col-hex">Yes (Internal)</td><td>BLE Only</td><td>Wi-Fi 6E + Eth</td><td>No</td><td>Yes</td><td>No</td></tr>
+            <tr><td>Sub-GHz / NFC / IR</td><td class="col-hex">All Built In</td><td>All Built In</td><td>None</td><td>None</td><td>Built In</td><td>None</td></tr>
+            <tr><td>Logic Analyzer</td><td class="col-hex">Up to 100 MS/s (RLE) + 8MB</td><td>No</td><td>No</td><td>Via PulseView</td><td>No</td><td>Pro (PC Only)</td></tr>
+            <tr><td>Scope + Protected PSU</td><td class="col-hex">3.3/5V + 0–24V</td><td>No</td><td>No</td><td>1–5V PSU Only</td><td>No</td><td>Analog (PC Only)</td></tr>
+            <tr><td>AI Hardware Copilot</td><td class="col-hex">Built-in (Offline/BYOK)</td><td>No</td><td>Raw NPU Only</td><td>No</td><td>No</td><td>No</td></tr>
+            <tr><td>Amazon &amp; Corporate Legal</td><td class="col-hex">100% Open &amp; Legal</td><td>Banned on Amazon</td><td>Restricted</td><td>Open</td><td>Open</td><td>Open</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Technical Spec Sheet & Transparency Roadmap -->
+      <div class="spec-sheet reveal" id="specs">
+        <div class="spec-col">
+          <p class="kicker dark">IN THE BOX</p>
+          <ul class="spec-ul">
+            <li><strong>HEX // 01 Unit</strong> — 98×64×16.5mm Extruded 6061 Monolith, 2.8" IPS, ~2,312mAh LiPo (~130g)</li>
+            <li><strong>8-Pin Silicone Debug Harness</strong> — Color-coded loom + micro-grabber clips</li>
+            <li><strong>0–24V Analog Probe</strong> — Plus braided USB-C data &amp; charging cable</li>
+            <li><strong>Universal 0-Install Connectivity</strong> — Desktop USB-C (WebUSB 12Mbps Auto-Popup, CDC-NCM for Firefox/Safari, USB Drive, PulseView SUMP &amp; Wireless Bench Wi-Fi) + Android/iPhone Unified QR Code</li>
+          </ul>
+        </div>
+        <div class="spec-col">
+          <p class="kicker dark">DEVELOPMENT STATUS (NO VAPORWARE)</p>
+          <ul class="spec-ul">
+            <li><strong>Phase 01 · Complete</strong> — Dual-MCU architecture, 4-layer PCB spec &amp; live Web Workbench</li>
+            <li><strong>Phase 02 · In Progress</strong> — Physical ESP32-S3 + RP2350 breadboard &amp; 3D enclosure bring-up</li>
+            <li><strong>Phase 03 · Next</strong> — Rev 1 custom 4-layer ENIG PCB &amp; public desk-POV demos</li>
+            <li><strong>Phase 04 · Launch</strong> — Crowd Supply campaign, FCC/CE compliance &amp; Batch #1 shipping</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Clean Editorial FAQ -->
+      <div class="faq-block reveal" id="faq">
+        <p class="kicker dark">QUESTIONS ENGINEERS ASK</p>
+        <div class="faq-list" id="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Does the AI Copilot require a subscription — and is the bootloader unlocked?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a"><div class="faq-a-in">
+              <p>Zero subscription required and <strong>100% unlocked bootloader (OSHWA &amp; Crowd Supply compliant)</strong>. HEX // 01 works completely offline; for AI fault diagnosis or MicroPython generation, choose Hex Cloud AI, Bring Your Own Key (Gemini / OpenAI / Claude), or <strong>100% offline Local Ollama</strong>.</p>
+            </div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Does it work on iPhone, Android, Firefox, Safari, Windows, macOS, and Linux?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a"><div class="faq-a-in">
+              <p>Yes — 100% of devices with zero drivers. On Desktop, plug USB-C for driverless <strong>WebUSB Auto-Popup</strong> (Chrome/Edge), <strong>USB-Ethernet CDC-NCM</strong> (Firefox &amp; Safari), drag-and-drop USB Drive, PulseView (SUMP), or isolated Wireless Bench Wi-Fi. On <strong>Android &amp; iPhone</strong>, scan the on-screen QR code for instant local Wi-Fi WebSocket control (plus Android WebBLE outdoors).</p>
+            </div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Is it legal for Amazon, Digi-Key, and corporate expense reports?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a"><div class="faq-a-in">
+              <p>Yes. HEX // 01 is designed, documented, and certified strictly as an open-source Electronic Test &amp; Measurement instrument — no malicious RF cloning payloads, no regulatory stigma.</p>
+            </div></div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" type="button" aria-expanded="false">
+              <span>Why Crowd Supply instead of taking credit cards today?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-a"><div class="faq-a-in">
+              <p>We will not charge a dollar until working physical hardware is demonstrated on video and independently vetted. Crowd Supply (backed by Mouser Electronics) provides transparent escrow and global logistics.</p>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ACT VII: APPLE-STYLE RESERVATION (STUDIO BLACK) ==================== -->
+  <section class="chapter-dark reserve-sec" id="reserve">
+    <div class="wrap narrow center-txt">
+      <p class="kicker reveal">BATCH #1 · EARLY-BIRD RESERVATION</p>
+      <h2 class="display-lg reveal d1">Reserve HEX // 01 at $129.</h2>
+      <p class="lead reveal d2">
+        Waitlist members receive a 24-hour head start before our Crowd Supply launch — saving $40 off the $169 retail MSRP. Zero spam, zero upfront charge.
+      </p>
+
+      <div class="pricing-strip reveal d2">
+        <div class="p-mini">
+          <span class="p-tag">EARLY-BIRD · 48H</span>
+          <strong>$129</strong>
+          <small>MSRP $169 · Probes included</small>
+        </div>
+        <div class="p-mini">
+          <span class="p-tag">STUDENT / EDU</span>
+          <strong>$129</strong>
+          <small>Verified academic labs</small>
+        </div>
+        <div class="p-mini">
+          <span class="p-tag">LAUNCH BUNDLE</span>
+          <strong>$199</strong>
+          <small>Includes Hex LoRa + Case</small>
+        </div>
+      </div>
+
+      <form class="reserve-form reveal d3" id="waitlist-form" novalidate>
+        <input type="email" id="waitlist-email" class="reserve-input" placeholder="engineer@company.com" required autocomplete="email" />
+        <button type="submit" class="pill-btn pill-light pill-lg">Join Waitlist</button>
+      </form>
+      <div class="reserve-feedback" id="waitlist-feedback">We only email for real hardware milestones and launch day.</div>
+
+      <!-- Post-Signup Module Demand Vote -->
+      <div class="vote-panel" id="post-signup-panel" hidden>
+        <p class="vote-confirm" id="ps-email-confirm">Spot reserved.</p>
+        <p class="vote-q">Which magnetic module should we prioritize first for Batch #1?</p>
+        <div class="vote-row" id="module-vote-grid">
+          <button type="button" class="v-chip" data-mod="Hex LoRa / Meshtastic">LoRa / Meshtastic</button>
+          <button type="button" class="v-chip" data-mod="Hex CAN / OBD-II">CAN / OBD-II</button>
+          <button type="button" class="v-chip" data-mod="Hex Power Profiler">Power Profiler (µA)</button>
+          <button type="button" class="v-chip" data-mod="Hex GPS + BME680">GPS + BME680</button>
+        </div>
+        <div class="vote-status" id="ps-vote-status"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Minimal Architectural Footer -->
+  <footer class="footer">
+    <div class="wrap">
+      <div class="footer-top">
+        <span class="wordmark"><span class="leica-dot"></span><span>HEX // 01</span></span>
+        <div class="footer-links">
+          <a href="../web-app/index.html">Browser Workbench</a>
+          <a href="#dissect">Engineering</a>
+          <a href="#instrument">Live Display</a>
+          <a href="#bench">Comparison</a>
+          <a href="#specs">Tech Specs</a>
+        </div>
+        <span class="footer-copy">© 2026 HEX Instruments</span>
+      </div>
+      <p class="footer-legal">
+        All third-party product names and trademarks (including Flipper Zero, Flipper One, Saleae, Bus Pirate, LilyGO, and Sigrok/PulseView) belong to their respective owners. Specifications reflect publicly available data for informational comparison only.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Minimal Chapter Navigation Rail (Desktop) -->
+  <aside class="chapter-rail" id="chapter-rail" aria-label="Page sections">
+    <a href="#top" class="cr-dot active" data-sec="top" aria-label="Overview"><span>Overview</span></a>
+    <a href="#dissect" class="cr-dot" data-sec="dissect" aria-label="Engineering"><span>Engineering</span></a>
+    <a href="#instrument" class="cr-dot" data-sec="instrument" aria-label="Live Display"><span>Display</span></a>
+    <a href="#materials" class="cr-dot" data-sec="materials" aria-label="Materials"><span>Materials</span></a>
+    <a href="#bench" class="cr-dot" data-sec="bench" aria-label="Comparison"><span>Benchmark</span></a>
+    <a href="#reserve" class="cr-dot" data-sec="reserve" aria-label="Reserve"><span>Reserve</span></a>
+  </aside>
+
+  <script src="main.js"></script>
+</body>
+</html>

@@ -1,1 +1,0 @@
-# HEX // 01 MONOLITH (REV 2.5)
