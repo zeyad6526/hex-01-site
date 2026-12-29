@@ -195,43 +195,45 @@ document.querySelectorAll('.bezel-chassis, .swatch-card').forEach(el => {
   let psuTripped = false;
   let modIdx = 0;
   const MODS = [
-    { name: 'HEX LORA / MESHTASTIC', addr: '0x50', info: 'SX1262 · 868 MHz · RSSI -64 dBm' },
-    { name: 'HEX CAN / OBD-II', addr: '0x51', info: '500 kbps · RPM 2,140 · 0 DTC Faults' },
-    { name: 'HEX POWER PROFILER', addr: '0x52', info: 'INA228 20-Bit · Deep Sleep 14.2 µA' },
-    { name: 'HEX GPS + BME680', addr: '0x53', info: '11 Sats Locked · 23.4°C · 44% RH' }
+    { name: 'HEX LORA / MESHTASTIC', addr: '0x50', info: 'SX1262 + PCA9536 · 868 MHz · RSSI -64 dBm' },
+    { name: 'HEX CAN-FD / OBD-II', addr: '0x51', info: 'MCP2518FD + B0505S Iso · 500 kbps · 0 DTC' },
+    { name: 'HEX POWER PROFILER', addr: '0x52', info: 'INA228 @ 0x45 · 0.1% Shunt · 14.2 µA' },
+    { name: 'HEX GPS + BME680', addr: '0x53', info: '25×25 Patch · 11 Sats · 23.4°C · 44% RH' },
+    { name: 'HEX THERMAL (NEW)', addr: '0x54', info: 'MLX90640 32×24 (0x33) · Hot Spot 68.4°C' },
+    { name: 'HEX VISION (NEW)', addr: '0x55', info: 'Macro SPI Cam + Ring LED · AI Part ID' }
   ];
   let phase = 0;
 
   function syncUI() {
     if (mode === 'logic') {
-      if (modeTitle) modeTitle.textContent = 'LOGIC ANALYZER · 100 MS/s';
+      if (modeTitle) modeTitle.textContent = 'LOGIC ANALYZER · 1–75 MS/s (PIO)';
       if (led) led.classList.toggle('ok', logicFixed);
       if (readout) {
         readout.textContent = logicFixed
-          ? 'CH0/CH1 I2C · ADDR 0x48 [ACK] · 10kΩ PULL-UPS ENGAGED'
-          : 'CH0/CH1 I2C · ADDR 0x48 [NACK] · FLOATING SDA/SCL DETECTED';
+          ? 'CH0/CH1 EXT I2C · ADDR 0x48 [ACK] · 10kΩ PULL-UPS ENGAGED'
+          : 'CH0/CH1 EXT I2C · ADDR 0x48 [NACK] · FLOATING SDA/SCL DETECTED';
       }
       actionBtn.textContent = logicFixed ? 'Inject Fault Again' : 'Apply AI Fix (10kΩ Pull-ups)';
     } else if (mode === 'power') {
-      if (modeTitle) modeTitle.textContent = 'PROTECTED PSU · 3.3V / 5.0V';
+      if (modeTitle) modeTitle.textContent = 'PROTECTED PSU · TPS61023 + SGM2553';
       if (led) led.classList.toggle('ok', !psuTripped);
       if (readout) {
         readout.textContent = psuTripped
-          ? 'SGM2553 TRIPPED IN 0.38 ms · OUTPUT CUT TO 0.00A · ZERO DAMAGE'
-          : '5.00V RAIL ACTIVE · 142 mA DRAW · SHORT-CIRCUIT FUSE ARMED';
+          ? 'SGM2553 2µs CLAMP / nFAULT TRIPPED · OUTPUT CUT · ZERO DAMAGE'
+          : '5.00V RAIL ACTIVE · 142 mA DRAW · 100/500 mA FUSE ARMED';
       }
       actionBtn.textContent = psuTripped ? 'Reset Electronic Fuse' : 'Simulate Dead-Short';
     } else if (mode === 'rf') {
-      if (modeTitle) modeTitle.textContent = 'SUB-GHZ SPECTRUM · TI CC1101';
+      if (modeTitle) modeTitle.textContent = 'SUB-GHZ SPECTRUM · TI CC1101 + SMA';
       if (led) led.classList.add('ok');
-      if (readout) readout.textContent = 'CENTER 433.92 MHz · PEAK -38 dBm · ISM TELEMETRY CARRIER';
+      if (readout) readout.textContent = 'CENTER 433.92 MHz (SMA WHIP) · PEAK -38 dBm · ISM TELEMETRY';
       actionBtn.textContent = 'Sweep 868 / 915 MHz';
     } else {
       const m = MODS[modIdx];
-      if (modeTitle) modeTitle.textContent = '10-PIN HOT-PLUG POGO · AT24C02 AUTO-DETECT';
+      if (modeTitle) modeTitle.textContent = '10-PIN HOT-PLUG POGO · 6-MODULE AUTO-DETECT';
       if (led) led.classList.add('ok');
       if (readout) readout.textContent = `EEPROM ${m.addr} · ${m.name} · ${m.info}`;
-      actionBtn.textContent = 'Snap Next Module';
+      actionBtn.textContent = 'Snap Next Module (6 Total)';
     }
   }
 
@@ -379,7 +381,7 @@ if (form && emailInput && feedback) {
         const res = await fetch(FORMSPREE_ENDPOINT, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ email, product: 'HEX-01', tier: 'early-bird-129' }),
+          body: JSON.stringify({ email, product: 'HEX-01-REV3', tier: 'early-bird-159' }),
         });
         if (!res.ok) throw new Error('Network error');
       } catch {
@@ -399,7 +401,7 @@ if (form && emailInput && feedback) {
 
     lastRegisteredEmail = email;
     emailInput.value = '';
-    feedback.textContent = `Confirmed — ${email} is reserved for the $129 Early-Bird batch.`;
+    feedback.textContent = `Confirmed — ${email} is reserved for the $159 Early-Bird waitlist.`;
     feedback.style.color = '#10b981';
 
     if (votePanel) {
