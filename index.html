@@ -78,7 +78,7 @@
         11 mm thinner than Flipper Zero, lighter than an iPhone 16 — verified with real CalculiX FEA, finite-Q Ngspice, and zero-clash 1:1 CAD before cutting steel.
       </h2>
       <p class="editorial-body reveal d2">
-        Zero orange plastic toys, zero cloud lock-in, unlocked bootloader. Every weak point exposed by our 5 independent audit committees was fixed at the geometry and circuit level: 7075-T6 C-Rim pinned to an RF-transparent 20%GF tie-bridge (Crush FoS 6.68), solid 0.50 mm 6061-T6 + Graphite thermal mid-frame (38.6°C steady FEA), switched dual-band 433/868/915 MHz 7th-order LPFs (&gt;52 dB H2 rejection), bidirectional SMBJ26CA + 60V PTC ±36V lab guard, and upgraded أک9×2 mm N52 + SPCC flux-keeper magnetic bay (&gt;99.9% retention).
+        Zero orange plastic toys, zero cloud lock-in, unlocked bootloader. Every weak point exposed by our 5 independent audit committees was fixed at the geometry and circuit level: 7075-T6 C-Rim pinned to an RF-transparent 20%GF tie-bridge (Crush FoS 6.68), solid 0.50 mm 6061-T6 + Graphite thermal mid-frame (38.6°C steady FEA), switched dual-band 433/868/915 MHz 7th-order LPFs (&gt;52 dB H2 rejection), bidirectional SMBJ26CA + 60V PTC ±36V lab guard, and upgraded Ø9×2 mm N52 + SPCC flux-keeper magnetic bay (&gt;99.9% retention).
       </p>
       <div class="stat-row reveal d3">
         <div class="stat-col">
@@ -116,8 +116,8 @@
           <p class="kicker dark">POST-LAUNCH COMMUNITY &amp; OTA SDK (HEX HUB — EXPERIMENTAL)</p>
           <ul class="spec-ul">
             <li><strong>Voice AI &amp; Acoustic Tools</strong> — Dedicated separated NS4168 2W Amp (0.95 cc sealed box) + bottom-port INMP441 MEMS mic for offline/BYOK voice &amp; FFT apps</li>
-            <li><strong>Field Programmer &amp; USB-C DRP Host Apps</strong> — HUSB320 DRP + 90خ© USB diff pair for serial consoles, SWD/SPI Flash utilities, HID macro pads &amp; Air Mouse</li>
-            <li><strong>Modular Rear Backpack Ecosystem</strong> — 10-Pin Flat-ENIG Dead-Front Bay + 2× أک9×2 mm N52 + ferromagnetic SPCC keepers + diagonal anti-reverse keys</li>
+            <li><strong>Field Programmer &amp; USB-C DRP Host Apps</strong> — HUSB320 DRP + 90Ω USB diff pair for serial consoles, SWD/SPI Flash utilities, HID macro pads &amp; Air Mouse</li>
+            <li><strong>Modular Rear Backpack Ecosystem</strong> — 10-Pin Flat-ENIG Dead-Front Bay + 2× Ø9×2 mm N52 + ferromagnetic SPCC keepers + diagonal anti-reverse keys</li>
             <li><strong>Honest EVT Discipline</strong> — All CAD, FEA, SPICE &amp; 4L Gerbers are open and verified digitally; physical VNA, drop, thermal &amp; EMC lab sign-off gates Batch #1!</li>
           </ul>
         </div>
@@ -172,13 +172,13 @@
         </div>
         <div class="arch-note">
           <span class="mono-num">02</span>
-          <h3>Switched Dual-Band RF, 50خ© CPWG &amp; ±36V Bidir Guard</h3>
-          <p>Real finite-Q Ngspice verified: SKY13351 SPDT switches between dedicated 7th-order <strong>433 MHz (-52.4 dB H2 / -80.1 dB H3)</strong> and <strong>868/915 MHz (-52.5 dB H2 / -80.1 dB H3)</strong> branches over 0.32 mm 50خ© CPWG. Lab inputs pair 60V/50mA PTCs with bidirectional SMBJ26CA / SMAJ6.0CA clamps (<strong>0.0008 mW</strong> steady fault draw at -24V).</p>
+          <h3>Switched Dual-Band RF, 50Ω CPWG &amp; ±36V Bidir Guard</h3>
+          <p>Real finite-Q Ngspice verified: SKY13351 SPDT switches between dedicated 7th-order <strong>433 MHz (-52.4 dB H2 / -80.1 dB H3)</strong> and <strong>868/915 MHz (-52.5 dB H2 / -80.1 dB H3)</strong> branches over 0.32 mm 50Ω CPWG. Lab inputs pair 60V/50mA PTCs with bidirectional SMBJ26CA / SMAJ6.0CA clamps (<strong>0.0008 mW</strong> steady fault draw at -24V).</p>
         </div>
         <div class="arch-note">
           <span class="mono-num">03</span>
           <h3>UL-2054 Locked 14.0 mm Stack + Zero-Clash Ecosystem</h3>
-          <p>Locked 14.0 mm thickness protects the full <strong>0.65 mm EOL HV LiPo swell bay</strong>, 3-pin J_BAT + 10kخ© JEITA NTC hardware charge cutoff, flat B.Cu ENIG rear target pads, 33×18 mm NiZn NFC ferrite (Q_L=20 differential EMC filter + AAT), and <strong>0.000000 mmآ³</strong> clash across all 630 Wave-1 ecosystem pairs.</p>
+          <p>Locked 14.0 mm thickness protects the full <strong>0.65 mm EOL HV LiPo swell bay</strong>, 3-pin J_BAT + 10kΩ JEITA NTC hardware charge cutoff, flat B.Cu ENIG rear target pads, 33×18 mm NiZn NFC ferrite (Q_L=20 differential EMC filter + AAT), and <strong>0.000000 mm³</strong> clash across all 630 Wave-1 ecosystem pairs.</p>
         </div>
       </div>
     </div>
@@ -211,7 +211,7 @@
           <div class="ips-footer-bar">
             <span class="ips-status-led" id="ips-led"></span>
             <span id="ips-readout">CH0/CH1 EXT I2C · ADDR 0x48 [NACK] · MISSING PULL-UPS DETECTED</span>
-            <button type="button" class="ips-action-btn" id="ips-action-btn">Apply AI Fix (10kخ© Pull-ups)</button>
+            <button type="button" class="ips-action-btn" id="ips-action-btn">Apply AI Fix (10kΩ Pull-ups)</button>
           </div>
         </div>
 
@@ -276,7 +276,7 @@
         <div class="swatch-card">
           <div class="swatch-sample sw-gold"></div>
           <h3>14.5N Magnetic Bay + Flat ENIG</h3>
-          <p>2× أک9×2 mm N52 magnets + ferromagnetic SPCC keepers + 0.35 N low-force pogos (&gt;99.9% 10G retention) + diagonal anti-reverse keys + flat B.Cu ENIG target pads.</p>
+          <p>2× Ø9×2 mm N52 magnets + ferromagnetic SPCC keepers + 0.35 N low-force pogos (&gt;99.9% 10G retention) + diagonal anti-reverse keys + flat B.Cu ENIG target pads.</p>
         </div>
         <div class="swatch-card">
           <div class="swatch-sample sw-silicone"></div>
@@ -287,7 +287,7 @@
 
       <!-- Flush Magnetic Modules -->
       <div class="mod-divider reveal">
-        <p class="kicker">HEX-MOD V2.2 · 81.6 × 22.6 × 5.8 MM LOW-PROFILE BACKPACK · 0.000000 MMآ³ CLASH (630/630 PAIRS)</p>
+        <p class="kicker">HEX-MOD V2.2 · 81.6 × 22.6 × 5.8 MM LOW-PROFILE BACKPACK · 0.000000 MM³ CLASH (630/630 PAIRS)</p>
         <h3 class="display-md">Two focused Wave-1 lab modules at launch. Wave-2 &amp; MOD-X Linux/SDR post-shipment.</h3>
       </div>
 
@@ -296,7 +296,7 @@
           <span class="mod-idx">W1 · 02</span>
           <div class="mod-main">
             <h4>MOD-02 · Hex CAN-FD / OBD-II <span class="tag-pill">WAVE-1 LAUNCH · Galvanic Isolation</span></h4>
-            <p>MCP2518FD SPI CAN-FD + ADuM1201 + B0505S-1WR3 + TJA1051 + 120خ© termination switch + bottom-stepped 3-pin Phoenix terminal (zero kickstand interference).</p>
+            <p>MCP2518FD SPI CAN-FD + ADuM1201 + B0505S-1WR3 + TJA1051 + 120Ω termination switch + bottom-stepped 3-pin Phoenix terminal (zero kickstand interference).</p>
           </div>
           <span class="mod-cost">$59</span>
         </div>
@@ -353,7 +353,7 @@
             </tr>
           </thead>
           <tbody>
-            <tr><td>Price (USD)</td><td class="col-hex strong">$199 EB / $229 / $249 MSRP</td><td>$169–$199</td><td>~$82.50</td><td>~$379</td></tr>
+            <tr><td>Price (USD)</td><td class="col-hex strong">$189 EB / $219 / $249 MSRP</td><td>$169–$189</td><td>~$82.50</td><td>~$379</td></tr>
             <tr><td>Size &amp; Mass</td><td class="col-hex">118×68×14.0 mm · ~143.5 g</td><td>100×40×25 mm · 102 g</td><td>PC Tethered</td><td>PC Tethered</td></tr>
             <tr><td>Display &amp; Build</td><td class="col-hex">3.5" 2.5D IPS · 7075-T6 C-Rim</td><td>1.4" Mono LCD · ABS</td><td>None</td><td>None</td></tr>
             <tr><td>Compute &amp; Logic</td><td class="col-hex">ESP32-S3 + RP2350B · 75 MS/s</td><td>STM32WB55</td><td>RP2350B</td><td>FPGA 125 MS/s</td></tr>
@@ -381,7 +381,7 @@
             <li><strong>Gate 0 · Done</strong> — 5-Committee V2.2 Hardened CAD (0 clash), 4L ENIG KiCad PCB (0 DRC), 5/5 CalculiX FEA, 4/4 Finite-Q Ngspice &amp; 3.5M scenarios</li>
             <li><strong>Gate 1 · Active Now</strong> — Physical Breadboard proof ($55 kit: ESP32-S3 + RP2350 + 3.5" IPS + CC1101 + NFC + VL53L4CX) &amp; 20–30 engineer interviews</li>
             <li><strong>Gate 2 · Months 4–7</strong> — 4-Layer ENIG EVT PCBA + CNC 7075-T6 C-Rim + NanoVNA RF/NFC tuning, thermal chamber &amp; 1.2 m drop qualification</li>
-            <li><strong>Gate 3 · Months 8–16</strong> — Crowd Supply launch ($199 EB / $229 Core), FCC 15B/15C + CE RED EN 18031 + FDA CDRH Class 1 Laser &amp; Batch #1 shipment</li>
+            <li><strong>Gate 3 · Months 8–16</strong> — Crowd Supply launch ($189 EB / $219 Core), FCC 15B/15C + CE RED EN 18031 + FDA CDRH Class 1 Laser &amp; Batch #1 shipment</li>
           </ul>
         </div>
       </div>
@@ -401,11 +401,11 @@
           </div>
           <div class="faq-item">
             <button class="faq-q" type="button" aria-expanded="false">
-              <span>Why did you raise Early-Bird from $169 to $199 / $229 Core?</span>
+              <span>Why did you raise Early-Bird from $169 to $189 / $219 Core?</span>
               <span class="faq-plus">+</span>
             </button>
             <div class="faq-a"><div class="faq-a-in">
-              <p>Honest hardware economics. Our independent Committee 5 unit-economics audit showed that a 3.5" IPS + 7075-T6 C-Rim + 4L ENIG + switched dual-band RF + UN38.3 HV LiPo costs ~$76 EXW (~$82 EU / ~$103 US DDP) at 1K units. Pricing at $199 Early-Bird / $229 Core / $249 MSRP guarantees we never run out of cash during FCC/CE certification or fulfillment.</p>
+              <p>Honest hardware economics. Our independent Committee 5 unit-economics audit showed that a 3.5" IPS + 7075-T6 C-Rim + 4L ENIG + switched dual-band RF + UN38.3 HV LiPo costs ~$76 EXW (~$82 EU / ~$103 US DDP) at 1K units. Pricing at $189 Early-Bird / $219 Core / $249 MSRP guarantees we never run out of cash during FCC/CE certification or fulfillment.</p>
             </div></div>
           </div>
           <div class="faq-item">
@@ -423,7 +423,7 @@
               <span class="faq-plus">+</span>
             </button>
             <div class="faq-a"><div class="faq-a-in">
-              <p>Yes — every FreeCAD B-Rep clash check (0.000000 mmآ³), CalculiX 3D FEA study (5/5 PASS), finite-Q Ngspice simulation (4/4 PASS), and KiCad 10.0.9 DRC (0 errors / 0 unconnected) is committed openly in our GitHub repo. Physical EVT lab tests (VNA, drop, thermal chamber, EMC) will be published on video before we charge a dollar.</p>
+              <p>Yes — every FreeCAD B-Rep clash check (0.000000 mm³), CalculiX 3D FEA study (5/5 PASS), finite-Q Ngspice simulation (4/4 PASS), and KiCad 10.0.9 DRC (0 errors / 0 unconnected) is committed openly in our GitHub repo. Physical EVT lab tests (VNA, drop, thermal chamber, EMC) will be published on video before we charge a dollar.</p>
             </div></div>
           </div>
         </div>
@@ -435,20 +435,20 @@
   <section class="chapter-dark reserve-sec" id="reserve">
     <div class="wrap narrow center-txt">
       <p class="kicker reveal">BATCH #1 · PRE-LAUNCH WAITLIST</p>
-      <h2 class="display-lg reveal d1">Reserve HEX // 01 V2.2 at $199.</h2>
+      <h2 class="display-lg reveal d1">Reserve HEX // 01 V2.2 at $189.</h2>
       <p class="lead reveal d2">
-        Waitlist members get early access to our working EVT bench demos, user interviews, and a 48-hour Founders Early-Bird head start ($199 vs $249 MSRP). Zero spam, zero upfront charge.
+        Waitlist members get early access to our working EVT bench demos, user interviews, and a 48-hour Founders Early-Bird head start ($189 vs $249 MSRP). Zero spam, zero upfront charge.
       </p>
 
       <div class="pricing-strip reveal d2">
         <div class="p-mini">
           <span class="p-tag">EARLY-BIRD · 48H DTC</span>
-          <strong>$199</strong>
+          <strong>$189</strong>
           <small>MSRP $249 · 12-Wire Probes + RP-SMA</small>
         </div>
         <div class="p-mini">
           <span class="p-tag">CAMPAIGN CORE</span>
-          <strong>$229</strong>
+          <strong>$219</strong>
           <small>Full 14.0 mm V2.2 ULTRA Lab</small>
         </div>
         <div class="p-mini">
@@ -493,7 +493,7 @@
           <a href="#bench">Comparison</a>
           <a href="#specs">Roadmap</a>
         </div>
-        <span class="footer-copy">آ© 2026 HEX Instruments · V2.2 ULTRA (14.0 mm · 5-Committee Hardened)</span>
+        <span class="footer-copy">© 2026 HEX Instruments · V2.2 ULTRA (14.0 mm · 5-Committee Hardened)</span>
       </div>
       <p class="footer-legal">
         All third-party trademarks belong to their respective owners. HEX // 01 V2.2 ULTRA specifications reflect verified Pre-EVT CAD, CalculiX FEA, finite-Q Ngspice, and KiCad 10.0.9 DRC milestones subject to physical EVT bench, VNA, drop, thermal chamber, and FCC/CE certification.
