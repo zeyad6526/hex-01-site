@@ -12,8 +12,8 @@
   --light-text: #111113;
   --light-muted: #5e5e66;
 
-  /* Single Leica-style precision signal accent — never splashed across prose */
-  --signal: #e53935;
+  /* Signature Ice-Cyan precision signal accent — ZERO orange anywhere */
+  --signal: #00e5ff;
   --emerald: #10b981;
 
   --sans: 'Inter', -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', sans-serif;
