@@ -381,7 +381,7 @@ if (form && emailInput && feedback) {
         const res = await fetch(FORMSPREE_ENDPOINT, {
           method: 'POST',
           headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
-          body: JSON.stringify({ email, product: 'HEX-01-REV3.2', tier: 'early-bird-189' }),
+          body: JSON.stringify({ email, product: 'HEX-01-V2.2-ULTRA', tier: 'early-bird-189' }),
         });
         if (!res.ok) throw new Error('Network error');
       } catch {
@@ -406,7 +406,7 @@ if (form && emailInput && feedback) {
       feedback.style.color = '#10b981';
     } else {
       feedback.textContent = `Demo preview only (local browser storage — live Formspree endpoint pending EVT launch): ${email}`;
-      feedback.style.color = '#f59e0b';
+      feedback.style.color = '#00e5ff';
     }
 
     if (votePanel) {
